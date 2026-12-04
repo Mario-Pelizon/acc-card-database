@@ -1,0 +1,57 @@
+import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
+import sharp from 'sharp';
+import {bodies,specialEnglish,markers,shared} from './war-translations.mjs';
+const root='public/manual_assets/war_of_the_seas';
+const db=JSON.parse(await fs.readFile('reports/war-of-the-seas/cards-before.json','utf8'));
+const hash=s=>crypto.createHash('sha256').update(s).digest('hex');
+const tr=(en,pt)=>({en,pt,status:'translated',sourceHash:hash(en)});
+const manifest={update:'11.0.0 — War of the Seas',observedVersion:'11.0.3',origin:'Capturas diretas do jogo fornecidas pelo usuário',createdAt:new Date().toISOString(),manifestCreatedLocally:true,notes:['ZIP acc_cartas_2 (1) é duplicado de acc_cartas_2: considerado uma vez.','Manifesto e moon_icons não vieram nos ZIPs; este manifesto documenta a integração e os ícones são recortes da captura sources/moon_shop.webp.','Preços da loja são preços exibidos, não chances de obtenção.','O pacote cobre parte da atualização.','Tyrant Captain Raid / Domi é o texto documentado no Update Logs local; o complemento encoberto na captura continua não confirmado.'],cards:[],moons:[]};
+const overrides={};
+const basic={ageless_knight:['25.2K','12.6K'],awakened_cat_burglar:['24.22K','12.11K'],awakened_snake_empress:['23.72K','11.86K'],black_leg_cook:['26.69K','13.35K'],cyborg_shipwright:['25.06K','12.53K'],deity_knight_leader:['25.87K','12.94K'],deity_valley_champion:['26.5K','13.25K'],demon_child:['25.53K','12.76K'],monster_doctor:['24.56K','12.28K'],poseidon:[null,null],primordial_ember:[null,null],red_haired_tyrant:['32.12K','16.06K'],sniper_king:['23.87K','11.94K'],son_of_the_sea:['26.27K','13.14K'],the_strongest_swordsman:['24.49K','12.24K'],thorn_shepherd:['34.49K','17.25K'],tyrant_bear:['23.24K','11.62K'],tyrant_captain:['24.9K','12.45K'],tyrant_of_the_pirates:['32.12K','16.06K']};
+const holy=['tyrant_bear','awakened_snake_empress','the_strongest_swordsman','ageless_knight','deity_knight_leader','deity_valley_champion','poseidon','primordial_ember'];
+const raid=['tyrant_captain','tyrant_of_the_pirates','red_haired_tyrant'];
+const outlaw=['awakened_cat_burglar','demon_child','black_leg_cook','cyborg_shipwright','sniper_king','monster_doctor','son_of_the_sea'];
+for(const slug of Object.keys(bodies)){
+ const c=db.cards.find(c=>c.name.toLowerCase().replaceAll('-',' ')===slug.replaceAll('_',' '));
+ if(!c)throw Error('Carta ausente: '+slug);
+ const previous=structuredClone(c);
+ const [health,damage]=basic[slug];
+ const cardAsset=`cards/${slug}.png`,effectAsset=`effects/${slug}.png`,source=`sources/${slug}.webp`;
+ const meta=await sharp(`${root}/${cardAsset}`).metadata();
+ c.image={...c.image,local:`/manual_assets/war_of_the_seas/${cardAsset}`,width:meta.width,height:meta.height,offlineAllowed:true};
+ const oldBody=c.abilities[0].effect.en.split('\n\n').filter(p=>!p.startsWith('(')&&!p.startsWith('Outlaw:')&&!/^(Weapons|Haki|Conqueror|Observation):/.test(p)).join('\n\n');
+ let en=specialEnglish[slug]||oldBody;
+ if(slug==='sniper_king')en=en.replace('seed in then','seed in them');
+ const markerRows=markers[slug].map(m=>typeof m==='string'?shared[m]:m).map(([label,en,pt])=>({label,text:tr(en,pt)}));
+ c.abilities=[{name:tr(slug==='demon_child'?'Cien Flour':c.abilities[0].name.en,slug==='demon_child'?'Cien Flour':c.abilities[0].name.en),effect:tr(en,bodies[slug]),conditions:null,limitations:null}];
+ const s=c.stats.find(s=>s.border==='Basic');
+ if(s){s.health=health;s.damage=damage;s.raw=health?`HP : ${health}\nDMG : ${damage}`:null;}
+ if(holy.includes(slug))c.collections=[...new Set([...c.collections,'Holy Palace'])];
+ if(raid.includes(slug))c.collections=[...new Set([...c.collections,'Tyrant Captain Raid / Domi',...(slug==='tyrant_captain'?['Tyrant Captain Raid']:[])])];
+ if(outlaw.includes(slug))c.packs=[...new Set([...c.packs,'Outlaw Pack'])];
+ const notes=[];
+ if(slug==='thorn_shepherd')notes.push('Holy Palace Tower confirmado pela associação existente e pela página local Battle Towers; captura não expõe a categoria.');
+ if(raid.includes(slug))notes.push('Nome completo do cabeçalho encoberto não confirmado; nome documentado: Tyrant Captain Raid / Domi.');
+ if(slug==='black_leg_cook')notes.push('O original diz "lowest enemy" sem explicitar o atributo; tradução mantém essa ambiguidade.');
+ if(['tyrant_bear','the_strongest_swordsman'].includes(slug))notes.push('Outlaw aparece duas vezes no recorte; repetição preservada na ordem original, sem inferir acúmulo duplo.');
+ if(slug==='son_of_the_sea')notes.push('O original repete "twice" na mesma frase de follow-up; tradução mantém dois ataques adicionais, sem inferir quatro.');
+ c.verification={kind:'game-capture',version:'11.0.3',update:manifest.update,source:`/manual_assets/war_of_the_seas/${source}`,cardAsset:c.image.local,effectAsset:`/manual_assets/war_of_the_seas/${effectAsset}`,manifest:'/manual_assets/war_of_the_seas/manifest.json',verifiedAt:manifest.createdAt,limited:['red_haired_tyrant','tyrant_of_the_pirates'].includes(slug),statsNote:c.type==='support'?'Carta de suporte: não possui HP ou DMG próprios na captura.':'Basic: valores abreviados exibidos no jogo; podem estar arredondados. Bordas e valores anteriores preservados, sem extrapolação.',notes,markers:markerRows,previous:{abilities:previous.abilities,stats:previous.stats,collections:previous.collections,packs:previous.packs,image:previous.image,translationStatus:previous.translationStatus}};
+ // Só estados demonstrados pela revisão dos campos desta carta.
+ c.translationStatus=[c.obtainment,c.notes,...c.abilities.flatMap(a=>[a.name,a.effect])].every(t=>!t.en||t.status==='translated')?'translated':'review';
+ c.updatedAt=manifest.createdAt;
+ const fields=['image','abilities','stats','collections','packs','verification','translationStatus','updatedAt'];
+ overrides[c.id]={name:c.name,fields:Object.fromEntries(fields.map(f=>[f,c[f]]))};
+ manifest.cards.push({id:c.id,name:c.name,card:cardAsset,effect:effectAsset,source,border:'Basic',health,damage,limited:c.verification.limited,type:c.type,collections:c.collections,packs:c.packs,ability:{name:c.abilities[0].name.en,body:c.abilities[0].effect,markers:markerRows},notes});
+}
+const cerberus=db.cards.find(c=>c.name==='Cerberus');
+cerberus.verification={kind:'game-capture',version:'11.0.3',update:manifest.update,source:'/manual_assets/war_of_the_seas/sources/tyrant_captain.webp',manifest:'/manual_assets/war_of_the_seas/manifest.json',verifiedAt:manifest.createdAt,notes:['A captura confirma que Cerberus não é obtível diretamente: é invocado pela habilidade de Deity Knight Leader. Habilidade e atributos próprios de Cerberus não foram revisados nesta integração.'],markers:[],previous:{availability:cerberus.availability,obtainment:cerberus.obtainment}};
+overrides[cerberus.id]={name:cerberus.name,fields:{verification:cerberus.verification,availability:cerberus.availability,obtainment:cerberus.obtainment}};
+const names=['Harvest','Snow','Blood','Wolf','Blue','Eclipse','Monarch','Tsukuyomi','Inferno','Abyss','Spirit','Heavenly'];
+manifest.moons=names.map((n,i)=>({name:n+' Moon',order:i+1,icon:`moon_icons/${n.toLowerCase()}_moon.png`,source:'sources/moon_shop.webp',shopPrice:[39,59,119,119,219,299,349,449,549,649,649,649][i],priceMeaning:'Preço exibido na loja; não é chance.'}));
+db.history.push({at:manifest.createdAt,added:0,changed:20,retained:db.cards.length,summary:'War of the Seas: 19 artes locais, habilidades revisadas por capturas do jogo 11.0.3 e confirmação da invocação de Cerberus. Sem reimportação.'});
+db.generatedAt=manifest.createdAt;
+await fs.writeFile(root+'/manifest.json',JSON.stringify(manifest,null,2)+'\n');
+await fs.writeFile('data/manual-overrides.json',JSON.stringify(overrides,null,2)+'\n');
+await fs.writeFile('public/data/cards.json',JSON.stringify(db,null,2)+'\n');
+console.log('19 imagens / 19 habilidades / 12 luas / 0 novas cartas; 20 registros com proveniência.');

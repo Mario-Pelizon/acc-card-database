@@ -1,0 +1,1212 @@
+{
+  "update": "11.0.0 — War of the Seas",
+  "observedVersion": "11.0.3",
+  "origin": "Capturas diretas do jogo fornecidas pelo usuário",
+  "createdAt": "2026-12-03T04:12:02.285Z",
+  "manifestCreatedLocally": true,
+  "notes": [
+    "ZIP acc_cartas_2 (1) é duplicado de acc_cartas_2: considerado uma vez.",
+    "Manifesto e moon_icons não vieram nos ZIPs; este manifesto documenta a integração e os ícones são recortes da captura sources/moon_shop.webp.",
+    "Preços da loja são preços exibidos, não chances de obtenção.",
+    "O pacote cobre parte da atualização.",
+    "Tyrant Captain Raid / Domi é o texto documentado no Update Logs local; o complemento encoberto na captura continua não confirmado."
+  ],
+  "cards": [
+    {
+      "id": "acc-5071",
+      "name": "Ageless Knight",
+      "card": "cards/ageless_knight.png",
+      "effect": "effects/ageless_knight.png",
+      "source": "sources/ageless_knight.webp",
+      "border": "Basic",
+      "health": "25.2K",
+      "damage": "12.6K",
+      "limited": false,
+      "type": "attack",
+      "collections": [
+        "Holy Palace"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "Arrow Abyss",
+        "body": {
+          "en": "On battle-start, fire arrows at all enemies. Each enemy hit is embedded with an arrow. Whenever an embedded enemy attacks this card or an ally, there is a 35% chance an arrow redirects the attack to one of its allied cards, dealing 50% of the intended DMG to it and destroying the arrow. The first time each ally drops below 50% HP, bind the enemy and embed them with an arrow.\n\nOn entry and every other turn bind the active enemy in bandages for 1 turn. While binded, enemies are skill disabled and deal 35% less DMG. Each turn, follow-up with an arrow at the active enemy for 50% DMG, piercing the next enemy for half DMG, embedding an arrow in both.",
+          "pt": "No início da batalha, dispare flechas contra todos os inimigos. Cada inimigo atingido fica com uma flecha cravada. Sempre que um inimigo com flecha cravada ataca esta carta ou um aliado, há 35% de chance de uma flecha redirecionar o ataque para uma das cartas aliadas desse inimigo, causando a ela 50% do DMG pretendido e destruindo a flecha. Na primeira vez que cada aliado fica abaixo de 50% de HP, imobilize o inimigo e crave uma flecha nele.\n\nAo entrar e a cada dois turnos, imobilize o inimigo ativo com bandagens por 1 turno. Enquanto imobilizados, os inimigos têm suas habilidades desativadas e causam 35% menos DMG. A cada turno, realize um ataque adicional com uma flecha contra o inimigo ativo, causando 50% de DMG e perfurando o próximo inimigo com metade do DMG, cravando uma flecha em ambos.",
+          "status": "translated",
+          "sourceHash": "9591ce97b5e7aee3564f32400d591a1b946ef8ec86fe62ebde9a9ae792f491ca"
+        },
+        "markers": [
+          {
+            "label": "Battle Start",
+            "text": {
+              "en": "Battle start skills ignores any applicable skill disable, stun or freeze effects.",
+              "pt": "Habilidades de início de batalha ignoram quaisquer efeitos aplicáveis de desativação de habilidades, atordoamento ou congelamento.",
+              "status": "translated",
+              "sourceHash": "abd54ff85b4965e18fd8704904021de28f0f4fc36d605ce6a66a5446a60a14bf"
+            }
+          },
+          {
+            "label": "Effect Cap",
+            "text": {
+              "en": "This card cannot embed more than one arrow in each enemy at a time",
+              "pt": "Esta carta não pode cravar mais de uma flecha em cada inimigo por vez.",
+              "status": "translated",
+              "sourceHash": "5f082e54aa9e36ec5bfa3906f959317456d64bb047bb392f9f0dd8d9fcefffbb"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5057",
+      "name": "Awakened Cat Burglar",
+      "card": "cards/awakened_cat_burglar.png",
+      "effect": "effects/awakened_cat_burglar.png",
+      "source": "sources/awakened_cat_burglar.webp",
+      "border": "Basic",
+      "health": "24.22K",
+      "damage": "12.11K",
+      "limited": false,
+      "type": "attack",
+      "collections": [],
+      "packs": [
+        "Outlaw Pack"
+      ],
+      "ability": {
+        "name": "Weather Egg",
+        "body": {
+          "en": "On entry, gather storm clouds over all enemies. Enemies under the clouds deal 25% less DMG. At the end of each turn, apply 1 static to each enemy affected by storm clouds. After attacking, call down a Thunderbolt Tempo on the active enemy for 60% DMG. The bolt then chains to every enemy with Static for 35% DMG each.\n\nAt 2 Static, consume both stacks, stun them for 1 turn, and make them take 25% bonus DMG for 2 turns. Whenever an enemy effected by storm clouds dies, restore 20% max HP. Every other turn, summon Zeus, striking all enemies for 35% DMG and gain half the DMG dealt as a shield. Clouds disappear when this card dies.",
+          "pt": "Ao entrar, reúna nuvens de tempestade sobre todos os inimigos. Inimigos sob as nuvens causam 25% menos DMG. Ao final de cada turno, aplique 1 Static a cada inimigo afetado pelas nuvens de tempestade. Após atacar, invoque um Thunderbolt Tempo sobre o inimigo ativo, causando 60% de DMG. O raio então se propaga para cada inimigo com Static, causando 35% de DMG a cada um.\n\nCom 2 Static, consuma ambas as cargas, atordoe o inimigo por 1 turno e faça com que ele receba 25% de DMG adicional por 2 turnos. Sempre que um inimigo afetado pelas nuvens de tempestade morrer, restaure 20% do HP máximo. A cada dois turnos, invoque Zeus, atingindo todos os inimigos com 35% de DMG e recebendo metade do DMG causado como escudo. As nuvens desaparecem quando esta carta morre.",
+          "status": "translated",
+          "sourceHash": "a679430863fac2e008c5312b1ba0d2d44f1053bfef1154e86892c2dbd2b9c18e"
+        },
+        "markers": [
+          {
+            "label": "Effect Cap",
+            "text": {
+              "en": "This cards shield cannot exceed 150% of this cards base DMG",
+              "pt": "O escudo desta carta não pode exceder 150% do DMG base desta carta.",
+              "status": "translated",
+              "sourceHash": "6e8a8bb3d8e809978fb3633860995cf6210bfaa39710149d2098930d32937f43"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5070",
+      "name": "Awakened Snake Empress",
+      "card": "cards/awakened_snake_empress.png",
+      "effect": "effects/awakened_snake_empress.png",
+      "source": "sources/awakened_snake_empress.webp",
+      "border": "Basic",
+      "health": "23.72K",
+      "damage": "11.86K",
+      "limited": false,
+      "type": "attack",
+      "collections": [
+        "Holy Palace"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "Petrification",
+        "body": {
+          "en": "On entry, charm every enemy for their first attack, forcing them to attack their next ally for 75% DMG. When this card dies, remove all charms. At the start of each turn, this card has a 45% chance to petrify the active enemy for 1 turn.\n\nAfter attacking, fire an arrow at the active enemy for 55% DMG and the next enemy for 30% DMG. Petrified enemies take double DMG from this arrow.",
+          "pt": "Ao entrar, encante todos os inimigos para seu primeiro ataque, forçando-os a atacar seu próximo aliado com 75% de DMG. Quando esta carta morrer, remova todos os encantamentos. No início de cada turno, esta carta tem 45% de chance de petrificar o inimigo ativo por 1 turno.\n\nApós atacar, dispare uma flecha contra o inimigo ativo com 55% de DMG e contra o próximo inimigo com 30% de DMG. Inimigos petrificados recebem o dobro de DMG dessa flecha.",
+          "status": "translated",
+          "sourceHash": "497abe2de4175c2bd9fe6c02bf894f86214c66ca19d3fc4b9ca7ca1883029c87"
+        },
+        "markers": [
+          {
+            "label": "Activation Limit",
+            "text": {
+              "en": "Each enemy’s charm redirects its first attack once.",
+              "pt": "O encantamento de cada inimigo redireciona seu primeiro ataque uma vez.",
+              "status": "translated",
+              "sourceHash": "ee5571cb0c392ee9e0685ae226447535b111e56de3926fb215b9757ab38bc1f2"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5063",
+      "name": "Black Leg Cook",
+      "card": "cards/black_leg_cook.png",
+      "effect": "effects/black_leg_cook.png",
+      "source": "sources/black_leg_cook.webp",
+      "border": "Basic",
+      "health": "26.69K",
+      "damage": "13.35K",
+      "limited": false,
+      "type": "attack",
+      "collections": [],
+      "packs": [
+        "Outlaw Pack"
+      ],
+      "ability": {
+        "name": "Diable Jambe",
+        "body": {
+          "en": "Enemies have a 40% chance to miss this card, after attacking follow-up with a kick at the lowest enemy for 35% DMG, the enemy with the highest HP for 40% DMG and the active enemy for 45% DMG. each kick adds 5% DMG to the chain. If a kick kills an enemy, restart the chain.\n\nAfter kicking 6 enemies, ignite diable jambe restoring 50% max HP. On first fatal-hit, negate it, start a kick chain and guarantee the next miss.",
+          "pt": "Os inimigos têm 40% de chance de errar esta carta. Após atacar, realize uma sequência de chutes: no inimigo mais baixo com 35% de DMG, no inimigo com mais HP com 40% de DMG e no inimigo ativo com 45% de DMG. Cada chute adiciona 5% de DMG à sequência. Se um chute matar um inimigo, reinicie a sequência.\n\nApós chutar 6 inimigos, ative Diable Jambe, restaurando 50% do HP máximo. No primeiro golpe fatal, anule-o, inicie uma sequência de chutes e garanta que o próximo ataque inimigo erre.",
+          "status": "translated",
+          "sourceHash": "d444f2bbb0cb000cc9b37123c392822da16ea5facf1baf5bdaf0ea3abe0a40c1"
+        },
+        "markers": [
+          {
+            "label": "Activation Limit",
+            "text": {
+              "en": "The first fatal-hit is negated once per battle.",
+              "pt": "O primeiro golpe fatal é anulado uma vez por batalha.",
+              "status": "translated",
+              "sourceHash": "cea83c43323db9142fa104d74c241865a659177a1a5aafaa8594ded5091d5dea"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": [
+        "O original diz \"lowest enemy\" sem explicitar o atributo; tradução mantém essa ambiguidade."
+      ]
+    },
+    {
+      "id": "acc-5060",
+      "name": "Cyborg Shipwright",
+      "card": "cards/cyborg_shipwright.png",
+      "effect": "effects/cyborg_shipwright.png",
+      "source": "sources/cyborg_shipwright.webp",
+      "border": "Basic",
+      "health": "25.06K",
+      "damage": "12.53K",
+      "limited": false,
+      "type": "attack",
+      "collections": [],
+      "packs": [
+        "Outlaw Pack"
+      ],
+      "ability": {
+        "name": "Weapon Bay",
+        "body": {
+          "en": "Each turn, this card switches between Fortress and Cannon mode, everytime this card swaps modes, gain 15% max HP. This card reflects 20% of DMG taken.\n\nFortress, during Fortress this card gains 40% DMG absorption, and a shield for 15% of max HP. Double the effects of this cards DMG reflection while in Fortress.\n\nCannon, during Canon this card gains 25% DMG absorption. Whenever this card is attacked, counterattack with the Radical Beam for 50% DMG piercing the next enemy for half. Follow-up each attack at the active enemy and last living enemy for 40% DMG.",
+          "pt": "A cada turno, esta carta alterna entre os modos Fortress e Cannon. Sempre que muda de modo, ganha 15% de HP máximo. Esta carta reflete 20% do DMG recebido.\n\nFortress: nesse modo, esta carta ganha 40% de absorção de DMG e um escudo equivalente a 15% do HP máximo. Dobre os efeitos de reflexão de DMG desta carta enquanto estiver em Fortress.\n\nCannon: nesse modo, esta carta ganha 25% de absorção de DMG. Sempre que for atacada, contra-ataque com Radical Beam, causando 50% de DMG e perfurando o próximo inimigo com metade. Realize um ataque adicional após cada ataque contra o inimigo ativo e o último inimigo vivo, causando 40% de DMG.",
+          "status": "translated",
+          "sourceHash": "8d0514b98c609a55441e3bd9c37c1dce20dc63fbee1bca7b2895d70b930ac9fa"
+        },
+        "markers": [
+          {
+            "label": "Effect Cap",
+            "text": {
+              "en": "This card can only gain bonus HP from swapping modes 5 times.",
+              "pt": "Esta carta só pode ganhar HP adicional ao mudar de modo 5 vezes.",
+              "status": "translated",
+              "sourceHash": "2df3bdc510f752a76a99a1feee19d9d68b21da944f52b42c486f1dfd2caaa3ff"
+            }
+          },
+          {
+            "label": "Forms",
+            "text": {
+              "en": "Fortress\nCannon",
+              "pt": "Fortress\nCannon",
+              "status": "translated",
+              "sourceHash": "72446ba8f13357224328a82c99e65992447806c0f7f4a6d9746fce488ffa0597"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5072",
+      "name": "Deity Knight Leader",
+      "card": "cards/deity_knight_leader.png",
+      "effect": "effects/deity_knight_leader.png",
+      "source": "sources/deity_knight_leader.webp",
+      "border": "Basic",
+      "health": "25.87K",
+      "damage": "12.94K",
+      "limited": false,
+      "type": "attack",
+      "collections": [
+        "Holy Palace"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "Hellhound’s Master",
+        "body": {
+          "en": "On entry, summon Cerberus out of this card's blade at 100% stats. While active, follow-up at the active enemy for 45% DMG, then command Cerberus to leap at the enemy with the lowest HP for 40% of its DMG, marking it as Hellbound for 2 turns. Hellbound enemies take 20% bonus DMG.\n\nWhen Cerberus hits an enemy that is already Hellbound, deal 60% DMG instead and stun the target for 1 turn. The first time this card drops below 50% HP unleash Cerberus at every enemy and heal for 50% of the DMG dealt.",
+          "pt": "Ao entrar, invoque Cerberus da lâmina desta carta com 100% dos atributos. Enquanto ativa, realize um ataque adicional contra o inimigo ativo com 45% de DMG; em seguida, ordene que Cerberus salte sobre o inimigo com menos HP, causando 40% de seu DMG e marcando-o como Hellbound por 2 turnos. Inimigos Hellbound recebem 20% de DMG adicional.\n\nQuando Cerberus atingir um inimigo que já está Hellbound, cause 60% de DMG em vez disso e atordoe o alvo por 1 turno. Na primeira vez que esta carta ficar abaixo de 50% de HP, solte Cerberus contra todos os inimigos e cure 50% do DMG causado.",
+          "status": "translated",
+          "sourceHash": "b3bcc88b63726c3255298c456d3cbf235592e5af03b926a1f4c22d7ea512cf84"
+        },
+        "markers": [
+          {
+            "label": "Activation Limit",
+            "text": {
+              "en": "Cerberus is unleashed once when this card first drops below 50% HP.",
+              "pt": "Cerberus é solto uma vez quando esta carta fica abaixo de 50% de HP pela primeira vez.",
+              "status": "translated",
+              "sourceHash": "8cdace8b7ff3c482a0f9fc6061436747ae69da3d78812460799b948a627edadd"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5073",
+      "name": "Deity Valley Champion",
+      "card": "cards/deity_valley_champion.png",
+      "effect": "effects/deity_valley_champion.png",
+      "source": "sources/deity_valley_champion.webp",
+      "border": "Basic",
+      "health": "26.5K",
+      "damage": "13.25K",
+      "limited": false,
+      "type": "attack",
+      "collections": [
+        "Holy Palace"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "Hunting Grounds",
+        "body": {
+          "en": "On entry, declare the hunt and mark every enemy as Prey. Prey deal 25% less DMG to this card, cannot heal, and this card's attacks have 25% lifesteal against them. While active, follow-up with a cut at the active enemy for 55% DMG and the enemy with the lowest HP for 35% DMG.\n\nWhenever prey attacks this card, they become Hunted taking an additional 20% bonus DMG for 2 turns. Upon killing the Hunted, share 40% of the killing blow with the lowest HP enemy, healing for 40% of the DMG dealt.",
+          "pt": "Ao entrar, declare a caçada e marque todos os inimigos como Prey. Os inimigos Prey causam 25% menos DMG a esta carta, não podem se curar e os ataques desta carta têm 25% de roubo de vida contra eles. Enquanto ativa, realize um ataque adicional com um corte contra o inimigo ativo com 55% de DMG e contra o inimigo com menos HP com 35% de DMG.\n\nSempre que um inimigo Prey atacar esta carta, ele se torna Hunted, recebendo mais 20% de DMG adicional por 2 turnos. Ao matar um inimigo Hunted, compartilhe 40% do golpe final com o inimigo com menos HP, curando 40% do DMG causado.",
+          "status": "translated",
+          "sourceHash": "62df550c30065a27ac0edb1e54436c10af748d38a9e33293e58f35e27596d843"
+        },
+        "markers": [
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5061",
+      "name": "Demon Child",
+      "card": "cards/demon_child.png",
+      "effect": "effects/demon_child.png",
+      "source": "sources/demon_child.webp",
+      "border": "Basic",
+      "health": "25.53K",
+      "damage": "12.76K",
+      "limited": false,
+      "type": "attack",
+      "collections": [],
+      "packs": [
+        "Outlaw Pack"
+      ],
+      "ability": {
+        "name": "Cien Flour",
+        "body": {
+          "en": "On entry, bloom arms on the active enemy and the enemy with the highest DMG, restraining them for 3 turns. Restrained enemies deal 30% less DMG. After attacking, clutch all restrained enemies for 60% DMG with a 35% chance to stun for 1 turn. Each restrained enemy hit by this card grants 1 Petal.\n\nAt 3 petals, slam a giant arm into the active enemy for 150% DMG and next 2 living enemies for 50% DMG each, restrained enemies hit by it are stunned for 1 turn and their restraint is refreshed, this move then goes on cool-down for 1 turn. On first fatal-hit negate the hit, restore 25% HP, and bloom arms on all enemies restraining them for 2 turns.",
+          "pt": "Ao entrar, faça braços brotarem no inimigo ativo e no inimigo com maior DMG, prendendo-os por 3 turnos. Inimigos presos causam 30% menos DMG. Após atacar, aperte todos os inimigos presos, causando 60% de DMG com 35% de chance de atordoar por 1 turno. Cada inimigo preso atingido por esta carta concede 1 Petal.\n\nCom 3 pétalas, golpeie o inimigo ativo com um braço gigante, causando 150% de DMG e 50% de DMG a cada um dos próximos 2 inimigos vivos. Os inimigos presos atingidos ficam atordoados por 1 turno e sua prisão é renovada; esse movimento então entra em recarga por 1 turno. No primeiro golpe fatal, anule o golpe, restaure 25% de HP e faça braços brotarem em todos os inimigos, prendendo-os por 2 turnos.",
+          "status": "translated",
+          "sourceHash": "6d84f764e846456c9f772ee4c93efc939540be63e7f9deefd9f510ba97c8a78f"
+        },
+        "markers": [
+          {
+            "label": "Activation Limit",
+            "text": {
+              "en": "The first fatal-hit is negated once per battle.",
+              "pt": "O primeiro golpe fatal é anulado uma vez por batalha.",
+              "status": "translated",
+              "sourceHash": "cea83c43323db9142fa104d74c241865a659177a1a5aafaa8594ded5091d5dea"
+            }
+          },
+          {
+            "label": "Effect Cap",
+            "text": {
+              "en": "Enemies cannot have more then 1 restraint at a time",
+              "pt": "Os inimigos não podem ter mais de 1 prisão por vez.",
+              "status": "translated",
+              "sourceHash": "dd698256db4029bd06ce3757af2fab3f27f193f82a86bf613df4e0c9dee57246"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5058",
+      "name": "Monster Doctor",
+      "card": "cards/monster_doctor.png",
+      "effect": "effects/monster_doctor.png",
+      "source": "sources/monster_doctor.webp",
+      "border": "Basic",
+      "health": "24.56K",
+      "damage": "12.28K",
+      "limited": false,
+      "type": "attack",
+      "collections": [],
+      "packs": [
+        "Outlaw Pack"
+      ],
+      "ability": {
+        "name": "Rumble",
+        "body": {
+          "en": "While alive, each turn heal all allies for 15% max HP, the first time each ally is affected by a negative status effect, cleanse it and heal the ally. When an ally drops below 50% HP, double their next heal and transform into Heavy Point for 2 turns and follow-up each allies attack with a heavy punch at the active enemy for 50% DMG with a 35% chance to stun for 1 turn.\n\nOn entry, transform into Monster Point, heal no one while in Monster Point. Gain 50% bonus DMG and 35% DMG absorption, after attacking strike the active enemy and a random for 50% DMG each. Each time this card transforms, restore 10% HP to all allies.",
+          "pt": "Enquanto viva, a cada turno cure todos os aliados em 15% do HP máximo. Na primeira vez que cada aliado sofrer um efeito de status negativo, remova-o e cure o aliado. Quando um aliado ficar abaixo de 50% de HP, dobre sua próxima cura e transforme-se em Heavy Point por 2 turnos. Realize um ataque adicional após cada ataque dos aliados com um soco pesado contra o inimigo ativo, causando 50% de DMG com 35% de chance de atordoar por 1 turno.\n\nAo entrar, transforme-se em Monster Point. Não cure ninguém enquanto estiver em Monster Point. Ganhe 50% de DMG adicional e 35% de absorção de DMG. Após atacar, atinja o inimigo ativo e um inimigo aleatório com 50% de DMG cada. Sempre que esta carta se transformar, restaure 10% de HP de todos os aliados.",
+          "status": "translated",
+          "sourceHash": "1813c074c7954860022958e627030493a6a5a180871c362d309232f0814b1364"
+        },
+        "markers": [
+          {
+            "label": "Effect Cap",
+            "text": {
+              "en": "Each ally can only proc this cards under 50% actions once\nThis card can heal up to 6 times a battle",
+              "pt": "Cada aliado só pode ativar uma vez as ações desta carta que exigem HP abaixo de 50%.\nEsta carta pode curar até 6 vezes por batalha.",
+              "status": "translated",
+              "sourceHash": "ddceadb0d707fef08cd5878ada3c86029d883be338d55f2125fde58431e45007"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5065",
+      "name": "Poseidon",
+      "card": "cards/poseidon.png",
+      "effect": "effects/poseidon.png",
+      "source": "sources/poseidon.webp",
+      "border": "Basic",
+      "health": null,
+      "damage": null,
+      "limited": false,
+      "type": "support",
+      "collections": [
+        "Holy Palace"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "Princess of the Sea",
+        "body": {
+          "en": "All healing the supported card does is increased by 35%. Healing this card does that would go past a targets max HP is turned into a shield for 50% of the excess.\n\nIf paired with “Monster Doctor” raise their healing effect cap to 10 and instead increase healing by 45%",
+          "pt": "Toda cura realizada pela carta apoiada aumenta em 35%. A cura realizada por esta carta que ultrapassaria o HP máximo de um alvo é convertida em um escudo equivalente a 50% do excedente.\n\nSe combinada com “Monster Doctor”, aumente o limite de efeitos de cura dele para 10 e passe a aumentar a cura em 45%.",
+          "status": "translated",
+          "sourceHash": "1bbbfc1c5d01b2d3ddd6f73768a62a25960fed97e28205c4e69112005c88f91b"
+        },
+        "markers": [
+          {
+            "label": "Effect Cap",
+            "text": {
+              "en": "This skill’s shield won’t exceed 150% of the target’s base health.",
+              "pt": "O escudo desta habilidade não excede 150% da vida base do alvo.",
+              "status": "translated",
+              "sourceHash": "d0a9e6af6c5c3065b2f313b8c283605a18537b733584264578ee080a9afd4280"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5066",
+      "name": "Primordial Ember",
+      "card": "cards/primordial_ember.png",
+      "effect": "effects/primordial_ember.png",
+      "source": "sources/primordial_ember.webp",
+      "border": "Basic",
+      "health": null,
+      "damage": null,
+      "limited": false,
+      "type": "support",
+      "collections": [
+        "Holy Palace"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "Saint’s Weaponary",
+        "body": {
+          "en": "Each turn the supported card is active, gain a flame, at 2 flames consume them all and ignite the active enemy dealing 75% of the supported card’s DMG. Enemies hit cannot heal or reset their HP for 2 turns.\n\nIf the supported card has “King” or has “Saint” in its name, the ignite DMG pierces the next enemy for half.",
+          "pt": "A cada turno em que a carta apoiada estiver ativa, ganhe uma chama. Com 2 chamas, consuma todas e incendeie o inimigo ativo, causando 75% do DMG da carta apoiada. Inimigos atingidos não podem se curar nem redefinir seu HP por 2 turnos.\n\nSe a carta apoiada tiver “King” ou “Saint” em seu nome, o DMG da ignição perfura o próximo inimigo com metade.",
+          "status": "translated",
+          "sourceHash": "960e7c36b6c6343559f3d9539e1211799058d0aefeebe667c38f3742d85cd5f2"
+        },
+        "markers": [
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5075",
+      "name": "Red-Haired Tyrant",
+      "card": "cards/red_haired_tyrant.png",
+      "effect": "effects/red_haired_tyrant.png",
+      "source": "sources/red_haired_tyrant.webp",
+      "border": "Basic",
+      "health": "32.12K",
+      "damage": "16.06K",
+      "limited": true,
+      "type": "attack",
+      "collections": [
+        "Tyrant Captain Raid / Domi"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "Overwhelming Presence",
+        "body": {
+          "en": "On entry, release Haki debuffing all enemies DMG by 30% for 3 turns and dealing 75% DMG, enemies with lower DMG than this card are stunned for 1 turn. Repeat this effect every 3rd turn.\n\nGain 10% base stats for each enemy debuffed by this card's Haki for 2 turns. While active, if the active enemy drops below 50% HP, release Haki at the active enemy, if this Haki kills the active enemy, reset the cooldown on this card's entry effect.",
+          "pt": "Ao entrar, libere Haki, reduzindo o DMG de todos os inimigos em 30% por 3 turnos e causando 75% de DMG. Inimigos com DMG menor que o desta carta ficam atordoados por 1 turno. Repita esse efeito a cada 3º turno.\n\nGanhe 10% de atributos base por 2 turnos para cada inimigo enfraquecido pelo Haki desta carta. Enquanto ativa, se o inimigo ativo ficar abaixo de 50% de HP, libere Haki contra ele. Se esse Haki matar o inimigo ativo, reinicie a recarga do efeito de entrada desta carta.",
+          "status": "translated",
+          "sourceHash": "753d56f71c6cda713787330dc89866af08e43d0e96e3a439d1499a801261ad9d"
+        },
+        "markers": [
+          {
+            "label": "Effect Cap",
+            "text": {
+              "en": "This card can only gain 40% base stats from Haki.",
+              "pt": "Esta carta só pode ganhar 40% de atributos base por meio de Haki.",
+              "status": "translated",
+              "sourceHash": "c208efc2f01596dabe42dd451616ee42ce18648aca62e459167d3e6714583976"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": [
+        "Nome completo do cabeçalho encoberto não confirmado; nome documentado: Tyrant Captain Raid / Domi."
+      ]
+    },
+    {
+      "id": "acc-5056",
+      "name": "Sniper King",
+      "card": "cards/sniper_king.png",
+      "effect": "effects/sniper_king.png",
+      "source": "sources/sniper_king.webp",
+      "border": "Basic",
+      "health": "23.87K",
+      "damage": "11.94K",
+      "limited": false,
+      "type": "attack",
+      "collections": [],
+      "packs": [
+        "Outlaw Pack"
+      ],
+      "ability": {
+        "name": "Tall Tales",
+        "body": {
+          "en": "On battle-start, create 2 decoys, enemies have a 35% chance to have their attack redirected to a decoy. While active, enemies have a 40% chance to miss this card. After making them miss, fire a Kabuto shot at the active enemy for 40% DMG planting a Pop Green seed in them. After attacking, fire a Kabuto shot.\n\nSeeds sprout before an enemy attacks, dealing 45% DMG and reducing their DMG by 20% for 1 turn. The first time this card drops below 40% HP, panic and fire a Kabuto shot at every enemy for 40% DMG planting a seed in each",
+          "pt": "No início da batalha, crie 2 iscas. Os inimigos têm 35% de chance de ter seu ataque redirecionado para uma isca. Enquanto ativa, os inimigos têm 40% de chance de errar esta carta. Após fazê-los errar, dispare um tiro de Kabuto contra o inimigo ativo com 40% de DMG, plantando nele uma semente de Pop Green. Após atacar, dispare um tiro de Kabuto.\n\nAs sementes brotam antes de um inimigo atacar, causando 45% de DMG e reduzindo seu DMG em 20% por 1 turno. Na primeira vez que esta carta ficar abaixo de 40% de HP, entre em pânico e dispare um tiro de Kabuto contra cada inimigo com 40% de DMG, plantando uma semente em cada um.",
+          "status": "translated",
+          "sourceHash": "79db1ba2f4d88baf049ea7332392851b42e487557730036f8cd04b3164fc34ca"
+        },
+        "markers": [
+          {
+            "label": "Battle Start",
+            "text": {
+              "en": "Battle start skills ignores any applicable skill disable, stun or freeze effects.",
+              "pt": "Habilidades de início de batalha ignoram quaisquer efeitos aplicáveis de desativação de habilidades, atordoamento ou congelamento.",
+              "status": "translated",
+              "sourceHash": "abd54ff85b4965e18fd8704904021de28f0f4fc36d605ce6a66a5446a60a14bf"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "acc-5062",
+      "name": "Son of the Sea",
+      "card": "cards/son_of_the_sea.png",
+      "effect": "effects/son_of_the_sea.png",
+      "source": "sources/son_of_the_sea.webp",
+      "border": "Basic",
+      "health": "26.27K",
+      "damage": "13.14K",
+      "limited": false,
+      "type": "attack",
+      "collections": [],
+      "packs": [
+        "Outlaw Pack"
+      ],
+      "ability": {
+        "name": "Current of the Deep",
+        "body": {
+          "en": "On entry, create a Current for 2 turns. While the Current is active, enemies deal 35% less DMG. Whenever this card is attacked, counterattack for 50% DMG, cancelling the next follow-up. After attacking, follow-up twice on the active enemy twice for 45% DMG each.\n\nWhen the Current expires, it crashes on all enemies for 80% DMG, stunning them for 1 turn. Then create a new Current at the start of the next turn. The first time this card drops below 40% HP, create a Current, and restore 35% HP.",
+          "pt": "Ao entrar, crie uma Current por 2 turnos. Enquanto a corrente estiver ativa, os inimigos causam 35% menos DMG. Sempre que esta carta for atacada, contra-ataque com 50% de DMG, cancelando o próximo ataque adicional. Após atacar, realize dois ataques adicionais contra o inimigo ativo, cada um com 45% de DMG.\n\nQuando a corrente expirar, ela atingirá todos os inimigos com 80% de DMG, atordoando-os por 1 turno. Em seguida, crie uma nova corrente no início do próximo turno. Na primeira vez que esta carta ficar abaixo de 40% de HP, crie uma corrente e restaure 35% de HP.",
+          "status": "translated",
+          "sourceHash": "78413c9dbeadf53bc3cee34ec2c6bec127adc8ae59a7328a242b45db7c10d537"
+        },
+        "markers": [
+          {
+            "label": "Effect Cap",
+            "text": {
+              "en": "this card cannot have more then one active current, if an extra current is made the current will crash.",
+              "pt": "Esta carta não pode ter mais de uma corrente ativa; se uma corrente extra for criada, a corrente atingirá os inimigos.",
+              "status": "translated",
+              "sourceHash": "281f4583c3e72dbc8f0d0057c45b6278e99782828f6a5c60ec01f08d0a606e9f"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": [
+        "O original repete \"twice\" na mesma frase de follow-up; tradução mantém dois ataques adicionais, sem inferir quatro."
+      ]
+    },
+    {
+      "id": "acc-5069",
+      "name": "The Strongest Swordsman",
+      "card": "cards/the_strongest_swordsman.png",
+      "effect": "effects/the_strongest_swordsman.png",
+      "source": "sources/the_strongest_swordsman.webp",
+      "border": "Basic",
+      "health": "24.49K",
+      "damage": "12.24K",
+      "limited": false,
+      "type": "attack",
+      "collections": [
+        "Holy Palace"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "A Worthy Opponent",
+        "body": {
+          "en": "On entry and enemy entry, challenge the enemy reducing their DMG by 25%. While alive and active, all off field cards cannot act and are immune to DMG. Upon challenging an enemy pick one of 2 weapons. The first attack from each enemy is parried, negating the hit and countering for 50% DMG with the blade in hand.",
+          "pt": "Ao entrar e quando um inimigo entrar, desafie o inimigo, reduzindo seu DMG em 25%. Enquanto viva e ativa, todas as cartas fora de campo não podem agir e são imunes a DMG. Ao desafiar um inimigo, escolha uma de 2 armas. O primeiro ataque de cada inimigo é aparado, anulando o golpe e contra-atacando com 50% de DMG usando a lâmina em mãos.",
+          "status": "translated",
+          "sourceHash": "8d0ec8bcf83ae9645eb9b03594066c6c52c2211162a50cb5719f31a34941366d"
+        },
+        "markers": [
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          },
+          {
+            "label": "Activation Limit",
+            "text": {
+              "en": "The first attack from each enemy is parried once.",
+              "pt": "O primeiro ataque de cada inimigo é aparado uma vez.",
+              "status": "translated",
+              "sourceHash": "0f0e1c3d41045225d38179c90555422dc7183124b268ad84eb4267ef74be3d99"
+            }
+          },
+          {
+            "label": "Weapons",
+            "text": {
+              "en": "Cross Knife, if the enemy has lower DMG then this card. Follow-up each attack for 60% DMG and apply 1 Wound. Each Wound reduces the enemy’s DMG by 15% and deals 20% DMG per turn.\nYoru, if the enemy has higher DMG than this card. All DMG done is dealt as true DMG. Follow-up for 75% DMG. If the enemy has 2 wounds, swap to this weapon and attack, consuming all Wounds, adding 20% DMG to the strike per wound. This weapon executes enemies under 20% HP.",
+              "pt": "Cross Knife, se o inimigo tiver DMG menor que o desta carta. Realize um ataque adicional após cada ataque com 60% de DMG e aplique 1 Wound. Cada Wound reduz o DMG do inimigo em 15% e causa 20% de DMG por turno.\nYoru, se o inimigo tiver DMG maior que o desta carta. Todo DMG causado é DMG verdadeiro. Realize um ataque adicional com 75% de DMG. Se o inimigo tiver 2 feridas, troque para esta arma e ataque, consumindo todas as Wounds e adicionando 20% de DMG ao golpe por ferida. Esta arma executa inimigos abaixo de 20% de HP.",
+              "status": "translated",
+              "sourceHash": "41a782de6f41b3e680af53a7efaecedfe7bf5681963143102b771646870f9627"
+            }
+          },
+          {
+            "label": "Effect Limit",
+            "text": {
+              "en": "Cannot prevent the activation of off-field abilities that occur on battle start.",
+              "pt": "Não pode impedir a ativação de habilidades fora de campo que ocorrem no início da batalha.",
+              "status": "translated",
+              "sourceHash": "07786db4af690ccf839ae637988391b9efd2f924ef21413fa6bea3ebce616f94"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": [
+        "Outlaw aparece duas vezes no recorte; repetição preservada na ordem original, sem inferir acúmulo duplo."
+      ]
+    },
+    {
+      "id": "acc-5067",
+      "name": "Thorn Shepherd",
+      "card": "cards/thorn_shepherd.png",
+      "effect": "effects/thorn_shepherd.png",
+      "source": "sources/thorn_shepherd.webp",
+      "border": "Basic",
+      "health": "34.49K",
+      "damage": "17.25K",
+      "limited": false,
+      "type": "attack",
+      "collections": [
+        "Holy Palace Tower"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "Briar Prison",
+        "body": {
+          "en": "This card absorbs 25% of dmg taken. On entry, grow thorns over this card and the ally behind it for the rest of the battle. Whenever an enemy attacks a thorned card reflect 30% of DMG taken and reduce their dmg by 15% for 2 turns.\n\nAfter being attacked, apply 1 Vine on the enemy. After an enemy has 2 Vines, detonate them, skill disabling the active enemy for 1 turn and dealing 80% DMG to the active enemy and 40% DMG to the next enemy, healing for 50% of the DMG dealt.",
+          "pt": "Esta carta absorve 25% do DMG recebido. Ao entrar, faça espinhos crescerem sobre esta carta e o aliado atrás dela pelo restante da batalha. Sempre que um inimigo atacar uma carta com espinhos, reflita 30% do DMG recebido e reduza o DMG dele em 15% por 2 turnos.\n\nApós ser atacada, aplique 1 Vine no inimigo. Quando um inimigo tiver 2 Vines, detone-as, desativando as habilidades do inimigo ativo por 1 turno e causando 80% de DMG ao inimigo ativo e 40% de DMG ao próximo inimigo, curando 50% do DMG causado.",
+          "status": "translated",
+          "sourceHash": "5f8661a566eacd2ffc552948bb673c899ae47c82512f77d6d128cac0761777fc"
+        },
+        "markers": [
+          {
+            "label": "Activation Limit",
+            "text": {
+              "en": "Each thorned card can reduce enemy DMG once per turn.",
+              "pt": "Cada carta com espinhos pode reduzir o DMG inimigo uma vez por turno.",
+              "status": "translated",
+              "sourceHash": "27a9e2112f54225ef61c83d911ee46664f975824957377c00e792776100d5eb8"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          }
+        ]
+      },
+      "notes": [
+        "Holy Palace Tower confirmado pela associação existente e pela página local Battle Towers; captura não expõe a categoria."
+      ]
+    },
+    {
+      "id": "acc-5068",
+      "name": "Tyrant Bear",
+      "card": "cards/tyrant_bear.png",
+      "effect": "effects/tyrant_bear.png",
+      "source": "sources/tyrant_bear.webp",
+      "border": "Basic",
+      "health": "23.24K",
+      "damage": "11.62K",
+      "limited": false,
+      "type": "attack",
+      "collections": [
+        "Holy Palace"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "Pain Bubble",
+        "body": {
+          "en": "Whenever an ally or this card takes DMG, extract 25% of it into a Pain Bubble, preventing the DMG and storing it. The first time each ally is hit with a negative status effect, repel it to the active enemy.\n\nWhile active, follow-up with a Paw Blast dealing 50% DMG + 40% of the Pain Bubble’s stored amount. On first fatal-hit, negate it and store all DMG this card has taken throughout the fight in the Pain Bubble. On death, release the Pain Bubble at the active enemy.",
+          "pt": "Sempre que um aliado ou esta carta receber DMG, extraia 25% dele para uma Pain Bubble, evitando e armazenando esse DMG. Na primeira vez que cada aliado sofrer um efeito de status negativo, repila-o para o inimigo ativo.\n\nEnquanto ativa, realize um ataque adicional com Paw Blast, causando 50% de DMG + 40% da quantidade armazenada na Pain Bubble. No primeiro golpe fatal, anule-o e armazene na Pain Bubble todo o DMG que esta carta recebeu durante a luta. Ao morrer, libere a Pain Bubble contra o inimigo ativo.",
+          "status": "translated",
+          "sourceHash": "0aaeffab2dd5660a0bf6395ceeaf0df58032c0ca3a63b560973e930238896fec"
+        },
+        "markers": [
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          },
+          {
+            "label": "Activation Limit",
+            "text": {
+              "en": "The first fatal-hit is negated once per battle. Each ally’s first negative status is repelled once.",
+              "pt": "O primeiro golpe fatal é anulado uma vez por batalha. O primeiro status negativo de cada aliado é repelido uma vez.",
+              "status": "translated",
+              "sourceHash": "778e9d08cf045af8ff76aa099dc3144ace92478b9249d4c0c2949dbaf24a3766"
+            }
+          },
+          {
+            "label": "Effect Cap",
+            "text": {
+              "en": "Pain Bubble cannot exceed 150% base DMG, any DMG after this cap cannot be extracted and the ally takes the DMG in full.",
+              "pt": "Pain Bubble não pode exceder 150% do DMG base. Qualquer DMG após esse limite não pode ser extraído, e o aliado recebe o DMG integral.",
+              "status": "translated",
+              "sourceHash": "f888b5be1f49f88572b51dab7f271e228dad66dad50cc62a84ea8eb10da0afb5"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": [
+        "Outlaw aparece duas vezes no recorte; repetição preservada na ordem original, sem inferir acúmulo duplo."
+      ]
+    },
+    {
+      "id": "acc-5076",
+      "name": "Tyrant Captain",
+      "card": "cards/tyrant_captain.png",
+      "effect": "effects/tyrant_captain.png",
+      "source": "sources/tyrant_captain.webp",
+      "border": "Basic",
+      "health": "24.9K",
+      "damage": "12.45K",
+      "limited": false,
+      "type": "attack",
+      "collections": [
+        "Tyrant Captain Raid / Domi",
+        "Tyrant Captain Raid"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "Abyssal Eclipse",
+        "body": {
+          "en": "This card absorbs 35% of DMG taken. Each turn, this card uses a different Haki, cycling in order and starting with Armament. After attacking, release a shockwave dealing 30% DMG to all enemies. On first death, revive at 120% stats.",
+          "pt": "Esta carta absorve 35% do DMG recebido. A cada turno, usa um Haki diferente, seguindo a ordem e começando com Armament. Após atacar, libere uma onda de choque, causando 30% de DMG a todos os inimigos. Na primeira morte, reviva com 120% dos atributos.",
+          "status": "translated",
+          "sourceHash": "34f32af2d725d7f30042e8f6914b2bdc0aa0f79233a5640bd9ff53b25b86917d"
+        },
+        "markers": [
+          {
+            "label": "Execute Immunity",
+            "text": {
+              "en": "This card is immune to execute effects.",
+              "pt": "Esta carta é imune a efeitos de execução.",
+              "status": "translated",
+              "sourceHash": "a09c9d40209da3f4dbf13c57c155c368aa99771f7e250f81d856f789b91c46ba"
+            }
+          },
+          {
+            "label": "Haki",
+            "text": {
+              "en": "Armament: gain 35% stats for 3 turns, while this Haki is active this card is immune to skill disables.\nConqueror, enemies with lower DMG than this card are skill disabled for 1 turn, all enemies deal 20% less DMG while this Haki is active.\nObservation, the next 2 attack against this card misses, while this Haki is active, this card cannot miss its attacks or have its attacks dodged.",
+              "pt": "Armament: ganhe 35% de atributos por 3 turnos. Enquanto este Haki estiver ativo, esta carta é imune à desativação de habilidades.\nConqueror: inimigos com DMG menor que o desta carta têm suas habilidades desativadas por 1 turno. Todos os inimigos causam 20% menos DMG enquanto este Haki estiver ativo.\nObservation: os próximos 2 ataques contra esta carta erram. Enquanto este Haki estiver ativo, esta carta não pode errar seus ataques nem ter seus ataques esquivados.",
+              "status": "translated",
+              "sourceHash": "8eed03bce004e0f0fd8cf158b266e39825ecb93e9223b659582e4608159e4dca"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          },
+          {
+            "label": "Revive Limit",
+            "text": {
+              "en": "This skill can revive this card once.",
+              "pt": "Esta habilidade pode reviver esta carta uma vez.",
+              "status": "translated",
+              "sourceHash": "39475946f0baba02098b393e6a0161d89a89b9b3e80192fe404dd75ff24aa49e"
+            }
+          }
+        ]
+      },
+      "notes": [
+        "Nome completo do cabeçalho encoberto não confirmado; nome documentado: Tyrant Captain Raid / Domi."
+      ]
+    },
+    {
+      "id": "acc-5074",
+      "name": "Tyrant of the Pirates",
+      "card": "cards/tyrant_of_the_pirates.png",
+      "effect": "effects/tyrant_of_the_pirates.png",
+      "source": "sources/tyrant_of_the_pirates.webp",
+      "border": "Basic",
+      "health": "32.12K",
+      "damage": "16.06K",
+      "limited": true,
+      "type": "attack",
+      "collections": [
+        "Tyrant Captain Raid / Domi"
+      ],
+      "packs": [],
+      "ability": {
+        "name": "The Age of Pirates",
+        "body": {
+          "en": "This card absorbs 40% of DMG taken, storing it. On entry, laugh, gaining 15% of all allies DMG then granting every ally 15% DMG, cards with the “Outlaw” tag gain 25% DMG. While active, follow-up with a slash at the active enemy for 60% DMG, piercing the next enemy for half the DMG dealt.\n\nOn first death, survive at 1 HP and laugh. This card becomes untargetable for 2 turns. After those turns, execute this card, releasing all stored DMG at the active enemy as unblockable DMG, and begin the Age of Pirates buffing all allies by 25% max HP, cards with the “outlaw” tag gain 35% max HP.",
+          "pt": "Esta carta absorve 40% do DMG recebido, armazenando-o. Ao entrar, ria, ganhando 15% do DMG de todos os aliados; em seguida, conceda a cada aliado 15% de DMG. Cartas com a marca “Outlaw” ganham 25% de DMG. Enquanto ativa, realize um ataque adicional com um corte contra o inimigo ativo, causando 60% de DMG e perfurando o próximo inimigo com metade do DMG causado.\n\nNa primeira morte, sobreviva com 1 HP e ria. Esta carta não pode ser selecionada como alvo por 2 turnos. Após esses turnos, execute esta carta, liberando todo o DMG armazenado contra o inimigo ativo como DMG não bloqueável, e inicie a Age of Pirates, aumentando o HP máximo de todos os aliados em 25%. Cartas com a marca “outlaw” ganham 35% de HP máximo.",
+          "status": "translated",
+          "sourceHash": "3aa4914ea4243cbc9d2acac730085f2ba88ebf768c49ff352a9d3cc9f0cf76a6"
+        },
+        "markers": [
+          {
+            "label": "Activation Limit",
+            "text": {
+              "en": "This card survives its first death once.",
+              "pt": "Esta carta sobrevive à sua primeira morte uma vez.",
+              "status": "translated",
+              "sourceHash": "46c7d11aa2fe21b0f2354ef4ef3f7f8f282b272e008be5e4b7e6510ac4fc9f3c"
+            }
+          },
+          {
+            "label": "Execution Immunity",
+            "text": {
+              "en": "This card is immune to execution effects outside of this cards ability",
+              "pt": "Esta carta é imune a efeitos de execução externos à habilidade desta carta.",
+              "status": "translated",
+              "sourceHash": "833819edf390762cbe60effa8cdbd9db690a2ededca043eeba22f22e06073b9c"
+            }
+          },
+          {
+            "label": "Effect Cap",
+            "text": {
+              "en": "This card cannot gain DMG from allies with more then 150% of this cards base DMG.",
+              "pt": "Esta carta não pode ganhar DMG de aliados com mais de 150% do DMG base desta carta.",
+              "status": "translated",
+              "sourceHash": "e4132708a6692cd24ec846a938ba59f36d3f0dcb99e280a055253a59162aac09"
+            }
+          },
+          {
+            "label": "One Per Party",
+            "text": {
+              "en": "This skill is limited to being used by one member per party.",
+              "pt": "Esta habilidade só pode ser usada por um membro por equipe.",
+              "status": "translated",
+              "sourceHash": "94817c82f0f8fba019b8c2f879aa004e80d02d25101ef1cb273d3ed85dac15e0"
+            }
+          },
+          {
+            "label": "Outlaw",
+            "text": {
+              "en": "For each ally with the “outlaw” tag, gain 10% base stats.",
+              "pt": "Para cada aliado com a marca “outlaw”, ganhe 10% de atributos base.",
+              "status": "translated",
+              "sourceHash": "3457ec13e9aa0dcd18254bf609c387842e7a75741582002de0e5b8c67d7b3e96"
+            }
+          }
+        ]
+      },
+      "notes": [
+        "Nome completo do cabeçalho encoberto não confirmado; nome documentado: Tyrant Captain Raid / Domi."
+      ]
+    }
+  ],
+  "moons": [
+    {
+      "name": "Harvest Moon",
+      "order": 1,
+      "icon": "moon_icons/harvest_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 39,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Snow Moon",
+      "order": 2,
+      "icon": "moon_icons/snow_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 59,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Blood Moon",
+      "order": 3,
+      "icon": "moon_icons/blood_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 119,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Wolf Moon",
+      "order": 4,
+      "icon": "moon_icons/wolf_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 119,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Blue Moon",
+      "order": 5,
+      "icon": "moon_icons/blue_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 219,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Eclipse Moon",
+      "order": 6,
+      "icon": "moon_icons/eclipse_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 299,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Monarch Moon",
+      "order": 7,
+      "icon": "moon_icons/monarch_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 349,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Tsukuyomi Moon",
+      "order": 8,
+      "icon": "moon_icons/tsukuyomi_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 449,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Inferno Moon",
+      "order": 9,
+      "icon": "moon_icons/inferno_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 549,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Abyss Moon",
+      "order": 10,
+      "icon": "moon_icons/abyss_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 649,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Spirit Moon",
+      "order": 11,
+      "icon": "moon_icons/spirit_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 649,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    },
+    {
+      "name": "Heavenly Moon",
+      "order": 12,
+      "icon": "moon_icons/heavenly_moon.png",
+      "source": "sources/moon_shop.webp",
+      "shopPrice": 649,
+      "priceMeaning": "Preço exibido na loja; não é chance."
+    }
+  ]
+}

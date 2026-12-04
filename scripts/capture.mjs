@@ -1,0 +1,2 @@
+import {chromium} from '@playwright/test';
+const b=await chromium.launch();const p=await b.newPage({viewport:{width:1440,height:1000}});const errors=[];p.on('pageerror',e=>errors.push(String(e)));await p.goto('http://127.0.0.1:4173');await p.getByRole('button',{name:'Ver Green Bomber',exact:true}).count();await p.waitForSelector('.card-tile');await p.waitForTimeout(4000);await p.screenshot({path:'reports/album-initial.png',fullPage:false});console.log({title:await p.title(),cards:await p.locator('.card-tile').count(),errors});await b.close();

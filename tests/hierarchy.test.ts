@@ -1,0 +1,11 @@
+import {it,expect} from 'vitest';
+import fs from 'node:fs';
+import {albumGroups,contextualGroup,associations,classificationGaps} from '../src/lib/hierarchy';
+import {selectCards} from '../src/lib/catalog';
+import {DatabaseSchema} from '../src/schema';
+const db=DatabaseSchema.parse(JSON.parse(fs.readFileSync('public/data/cards.json','utf8')));
+it('agrupa luas por relações textuais documentadas, sem alterar cartas',()=>{const cards=db.cards.filter(c=>c.categories.includes('Moon Cycle Cards'));const before=JSON.stringify(cards);expect(contextualGroup({categories:['Moon Cycle Cards']})).toBe('moons');const groups=albumGroups(cards,'moons');expect(groups.length).toBeGreaterThan(5);expect(groups.some(([n])=>n==='Blood Moon')).toBe(true);expect(JSON.stringify(cards)).toBe(before)});
+it('usa pacotes, eventos, regiões, dungeons e temporadas existentes',()=>{for(const [category,mode]of [['Pack-Specific Cards','packs'],['Boss Cards','collections'],['Dungeon Mode Craftable Cards','dungeons'],['Battle Pass Exclusive Cards','seasons'],['Cyberpunk Event Cards','events']] as const){expect(contextualGroup({categories:[category]})).toBe(mode);expect(albumGroups(db.cards.filter(c=>c.categories.includes(category)),mode).some(([n])=>n!=='Não classificado')).toBe(true)}});
+it('não inventa raids ou banners e registra lacunas',()=>{const c=db.cards.find(c=>c.name==='Archangel Deity')!;expect(associations(c,'raids')).toEqual([]);expect(albumGroups([c],'raids')[0][0]).toBe('Não classificado');expect(classificationGaps([c])).toHaveLength(1)});
+it('permite múltiplos conjuntos sem duplicar contagem única, com ordem numérica',()=>{const c={...db.cards[0],collections:['Temporada 10','Temporada 2']};const groups=albumGroups([c],'collections');expect(groups.map(([n])=>n)).toEqual(['Temporada 2','Temporada 10']);expect(new Set(groups.flatMap(([,cs])=>cs.map(c=>c.id))).size).toBe(1)});
+it('pesquisa e ordena dentro de conjuntos sem manter grupos vazios',()=>{const cs=db.cards.filter(c=>c.categories.includes('Moon Cycle Cards'));const sorted=selectCards(cs,'',{},'name-desc');for(const[,cards]of albumGroups(sorted,'moons'))expect(cards.map(c=>c.name)).toEqual([...cards.map(c=>c.name)].sort((a,b)=>b.localeCompare(a)));const match=selectCards(cs,'Blood Flend',{},'name-asc');expect(albumGroups(match,'moons')).toHaveLength(1)});

@@ -1,0 +1,3 @@
+import fs from 'node:fs';import { chromium } from '@playwright/test';
+const url=JSON.parse(fs.readFileSync('public/data/cards.json')).cards[0].image.url;try{const r=await fetch(url);console.log('node',r.status,r.headers.get('content-type'),(await r.arrayBuffer()).byteLength)}catch(e){console.log('node error',String(e))}
+const b=await chromium.launch();const p=await b.newPage();let i=0;p.on('requestfailed',r=>{if(i++<5)console.log('failed',r.url(),r.failure())});p.on('response',r=>{if(r.url().includes('nocookie')&&i++<5)console.log('image response',r.status(),r.url())});await p.goto('http://127.0.0.1:4173');await p.waitForTimeout(3000);console.log('imgcount',await p.locator('img').count());await b.close();

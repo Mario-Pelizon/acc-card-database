@@ -1,0 +1,9 @@
+* text=auto
+*.png binary
+*.webp binary
+*.jpg binary
+*.bat text eol=crlf
+package-lock.json linguist-generated=true
+data/*.json linguist-generated=true
+public/data/*.json linguist-generated=true
+tests/fixtures/*.json linguist-generated=true

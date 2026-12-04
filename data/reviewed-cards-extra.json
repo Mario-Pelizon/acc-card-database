@@ -1,0 +1,429 @@
+{
+  "Pale Demon Lord": {
+    "ability": "Maldição de sangue",
+    "effect": "Marca os inimigos quando entram em campo. Cada inimigo marcado aumenta o ataque desta carta em 20%.",
+    "sourceEffectHash": "63856fa296d54c7e3f60089de5a8124f317dfdef20d1018d0d1c3e401bfe8796",
+    "sourceNameHash": "0c5b0621c798b0b508f52b93abdb23e8a02bbc6003372eca56d40f451017c1b8"
+  },
+  "Shadow Mage": {
+    "ability": "Bola das sombras",
+    "effect": "Após a carta apoiada atacar, dispara uma bola de fogo que causa dano equivalente a 25% do dano da carta apoiada.",
+    "sourceEffectHash": "efe65fec411a7903391420550a9aa61436264fc3986eae05e571721a79f160dd",
+    "sourceNameHash": "fa425698255fdeddc0cea605e85a1448daeb1a549f34edaf6941b9f8733aa210"
+  },
+  "Music Idol": {
+    "ability": "Tom melódico",
+    "effect": "Se a carta do oponente for mais comum que a carta apoiada, desativa a habilidade dela por 2 turnos.",
+    "sourceEffectHash": "ba88af6d2cbd11e0f64d907abe8e35be0767b8b39c73c8debcc596c218cdc4f7",
+    "sourceNameHash": "bf6249795a45141ae53908205a4e2d9ef2262bac33e932bce0186a7c639854ad"
+  },
+  "Shadow Bear": {
+    "ability": "Tanque",
+    "effect": "Ganha uma carga após cada ataque, concedendo 10% mais dano e vida por carga, até 3 cargas.",
+    "sourceEffectHash": "7dbafe5f70d59e283a79e00359cd81a25bc9e82f7dc09924552a78ea56847e10",
+    "sourceNameHash": "c0b21fb164deefc90926e559b64753c1c9ed1d14b09f3b8f283e8fe5df4cf2c4"
+  },
+  "Bamboo Demon": {
+    "ability": "Arte demoníaca: pacto explosivo",
+    "effect": "Espalha sangue no chão, que explode após 2 turnos causando dano equivalente a 20% da vida máxima do oponente.",
+    "sourceEffectHash": "b1fa93ca28b36bbeb3cddb02ef64c1c91970a9a1fe493719dfa714eeb70553c7",
+    "sourceNameHash": "5808db1ecbcc84f4480fccf7a2f4b8fbdd2d98f44cdaab50ed94d80c7881041a"
+  },
+  "Wild Hunter": {
+    "ability": "Carga de Nen",
+    "effect": "Ganha uma carga após cada ataque, concedendo 10% mais dano e vida por carga, até 3 cargas.",
+    "sourceEffectHash": "e4bbe672c83c9b65df32c1dd83ebe548a5359d14083d15a67ab4f51bb08da514",
+    "sourceNameHash": "05d0f8540a95eb04fd45b1a47be5d47f245891a1114377d3c21dd7d87001751f"
+  },
+  "Black Slime": {
+    "ability": "Revestimento de slime",
+    "effect": "Reduz todo o dano recebido pela carta apoiada em 60% no primeiro turno e em 40% no segundo turno.",
+    "sourceEffectHash": "7258bf509f1e2cebec7507a8d2ecd5304e85d8be4e3b834ecb6908a3fe2ea2c7",
+    "sourceNameHash": "93f373b80b1f2fe13562bdf3e8b6f73e6f8122984bd2e942de406b8d578bee0d"
+  },
+  "Metal Alchemist": {
+    "ability": "Transmutação de aço",
+    "effect": "Tem 30% de chance de refletir um ataque do oponente de volta para ele, causando 12% do dano original.",
+    "sourceEffectHash": "6c3e22bd8f0ac91ffb83861f3d70ab48372ba366f1a1c73aee3beb94b8681c52",
+    "sourceNameHash": "74b1a9106fc1baa1fef6400e16db5dcd8f0b874b9bd661dbefd72e78504b0d49"
+  },
+  "Mist Hashira": {
+    "ability": "Respiração da névoa",
+    "effect": "Esta carta tem uma chance base de 10% de esquivar de ataques, que aumenta em 5% a cada 10% de vida perdida.",
+    "sourceEffectHash": "ed4323f57e178745f7f07c0000c0df9d57b03ce4426ab997d4105b572b6ddd88",
+    "sourceNameHash": "58f78031072e9700f9b6bf128882cfe57d2f6e116f33f0fdc33e77ca745ab9b9"
+  },
+  "White Ghoul": {
+    "ability": "Fúria de Kagune",
+    "effect": "Após atacar, marca o campo e causa dano aos oponentes equivalente a 10% da vida máxima deles quando entram em campo.",
+    "sourceEffectHash": "66a87c46d944ef0da620e3c3219032cf425fb07c9a54a0a9d3c592d7b6e5bb60",
+    "sourceNameHash": "9fd82834002bd16b4e6cdde049581ac950d7656b72586583cbfcdd8fea11d107"
+  },
+  "Wizard King": {
+    "ability": "Distorção temporal",
+    "effect": "Após cada turno, esta carta tem 25% de chance de distorcer o tempo e remover o último efeito que lhe causou dano.",
+    "sourceEffectHash": "7cddeec5cc9715f037b98df0cef5cc3da5cb58a03ddd74c95d93c7dee706c75a",
+    "sourceNameHash": "037ac90c7e1ee070f9dea523811caa91e2b1f5c8018e4cc7753149ebb5eba7d7"
+  },
+  "Black Demon": {
+    "ability": "Corte antimagia",
+    "effect": "Tem 50% de chance de reduzir a eficácia das habilidades do oponente que dependem de sorte em 50% após atacar.",
+    "sourceEffectHash": "e818a8bbb05ac6ce37b67b8f5b25a42998d04b3a8043ae3997f25065f2b58c9e",
+    "sourceNameHash": "025f74f9e3cf0eced7670a75deaba89c7cfc7e8c2aaedf39d3cde9d668f3537c"
+  },
+  "Light Saintess": {
+    "ability": "Velocidade da luz",
+    "effect": "Esquiva do primeiro ataque inimigo, contra-ataca causando o dano desta carta e atordoa o oponente por 1 turno.",
+    "sourceEffectHash": "d8bcf8facf0f58915dccea081994db63e4451bcc24877bcd9eba1feb988e1b4c",
+    "sourceNameHash": "20e1a2c8ff97c081a2cddd8eb4c7e2c122f8f6fdd400f55938ef08625ad0bcff"
+  },
+  "Blade Captain": {
+    "ability": "Ataque implacável",
+    "effect": "35% de chance de esquivar de um ataque.\n\nSe esquivar de um ataque, lança rapidamente 3 cortes que causam 50% de dano cada.",
+    "sourceEffectHash": "148091dcb72025b7eb5ff10af8b3b0b3fbd9afe3985a2b54845305a115eaddfc",
+    "sourceNameHash": "f411885897d707b72cc9ea113a7fbff60de84c3d5987375b295ccb38aa2f17bc"
+  },
+  "Space Cowboy": {
+    "ability": "Atirador experiente",
+    "effect": "Contra-ataca após receber dano, disparando 6 tiros. Cada tiro causa dano equivalente a 5% da vida máxima desta carta.",
+    "sourceEffectHash": "24c505d1c5ece4547546be7162e2c1b502d68996e1d538f119b37c8c745db2c9",
+    "sourceNameHash": "ebb0d1585c57ad3ef6c36b4a2ed450a1508a711b2ea9b65c3e073e7508acad58"
+  },
+  "Blood Flend": {
+    "ability": "Linha da vida",
+    "effect": "50% de chance de os ataques desta carta causarem 30% de dano adicional em troca de 15% da vida máxima a cada vez.",
+    "sourceEffectHash": "0c3e77667b79e53566364bac19c7c3635a1632e5e3b688f91b5e922ba208735b",
+    "sourceNameHash": "342366304dbc7155e15bffbc8a8af674ad7d96c39573f09b06de5f25fe04b48e"
+  },
+  "Awakened Wild Hunter": {
+    "ability": "Pedra",
+    "effect": "Antes de atacar, fortalece o punho desta carta com Nen, fazendo com que o ataque seguinte cause 50% mais dano.",
+    "sourceEffectHash": "d48d3577fb5c57cf5b7eba061df6f65424b87d7d75efe7f9982ecd3f59989f78",
+    "sourceNameHash": "f302f0ea1db5df02bef4e6520435b493640eff8cf840ac709d6b5e5f746b3f76"
+  },
+  "Bijuu Beast": {
+    "ability": "Golpe de cauda",
+    "effect": "Esta carta tem uma chance base de 60% de esquivar de um ataque, que diminui em 16% a cada ataque esquivado.",
+    "sourceEffectHash": "6155ef11777ed964a485c687b5e5558b1643eb1c64931e323b030391df7992b1",
+    "sourceNameHash": "0361bd83953550ff1e7446d381a145bbe91a725f6cea2b500d0b732036093679"
+  },
+  "Lunar Angel": {
+    "ability": "Golpe fortalecido",
+    "effect": "Os ataques têm 25% de chance de causar dano adicional ao oponente equivalente a 75% da vida máxima desta carta.",
+    "sourceEffectHash": "c47a2d61063008573e534f19fa59e9b08cd2fd3d0f7767c3e669a7a6f9064cee",
+    "sourceNameHash": "e3824f9e5a8ed50fc3beae6212c6e2e99004a8b17198362bf3e1fd2e97dc8b9b"
+  },
+  "Candy Master": {
+    "ability": "Armadilha doce",
+    "effect": "Após cada turno, ganha um dos seguintes fortalecimentos:\n\n- +10% de vida\n\n- +10% de ataque\n\n- Esquiva do próximo ataque.",
+    "sourceEffectHash": "4fdad2857d601dfc41aadeb085bcec5bd8f5c226670fa660159adf8d2553bc0d",
+    "sourceNameHash": "f2701f0c15acfb51f0876193357923195184c5ec9ec1be8644289641b118ca7a"
+  },
+  "Crow Master": {
+    "ability": "Corvos ilusórios",
+    "effect": "Ao entrar em campo, esta carta tem 75% de chance de ganhar uma carga que lhe permite bloquear o primeiro ataque feito contra ela.",
+    "sourceEffectHash": "bb1c908c14200b2fc99771dc0fdf61809b11be7208cc61c7dd12863c55364c28",
+    "sourceNameHash": "964bd1ebcd7abac00615ea1fb920debe20fff74aa408ad541ed831cc9c0a946f"
+  },
+  "Terrible Tornado": {
+    "ability": "Reflexão psíquica",
+    "effect": "Esta carta reflete o primeiro ataque contra ela de volta para o atacante, causando 30% do dano que seria causado.",
+    "sourceEffectHash": "e63d7b6dd2ec4926557db5feaa2c2ff15a39461ce2ebd7333e390f4f3204bb96",
+    "sourceNameHash": "4833e8764d875a261c44f41e438cc28797d16b5337afcb472fe80f6ec4eac874"
+  },
+  "Awakened Sun Deity": {
+    "ability": "Bajrang Gun",
+    "effect": "Os ataques causam de 75% a 400% de dano. Derrotar um inimigo aumenta o dano em 20% e recupera 20% da vida máxima.",
+    "sourceEffectHash": "06362845bfb33d882d78e4096981ba78d50cb3fbe1c6ad77de9454a1b3848fb5",
+    "sourceNameHash": "dc0325b9e21a7a25d8b7d3206eb517e6b6bf494f8ffc99231769f8fd86156bf0"
+  },
+  "Crimson Vampire": {
+    "ability": "Pacto de sangue",
+    "effect": "Quando é derrotada, esta carta tem 50% de chance de reviver com a vida completamente restaurada.\n\n(Esta habilidade só pode ser ativada uma vez.)",
+    "sourceEffectHash": "fef91e869aea0d25cb3ac18bd0125f8c21560dd0cd5a161a1758e8acebad71aa",
+    "sourceNameHash": "64103997f71bf0a5fae7e03fb5569fcfd97d9112376bcc35745171c9f218e6dd"
+  },
+  "Frost Demon": {
+    "ability": "Florescimento de gelo",
+    "effect": "Após o primeiro ataque bem-sucedido, planta uma semente que cresce após 1 turno e congela o oponente por 2 turnos.",
+    "sourceEffectHash": "b4b7367060b01804c7366e4b280357bb951882f8b75164386170dee20cc04dff",
+    "sourceNameHash": "21a2fb9a867d808941d8059da3c5fc1e8f7de3f932d45f7308233173247a6f93"
+  },
+  "Pixie": {
+    "ability": "Pixie",
+    "effect": "Concede ao invocador 35% de chance de esquiva. Sempre que o invocador recebe dano, esta carta intercepta 40% desse dano.",
+    "sourceEffectHash": "dbdf0fe74a251b6141799f5f1f7807fd2c8aabe32fa3b02dad39018b22fe1271",
+    "sourceNameHash": "e8b883b1eadaa53446833525b155e4b887ae7d07cffd94befc49761fbb71d69b"
+  },
+  "Psycho Stalker": {
+    "ability": "Diário do futuro",
+    "effect": "Esta carta tem 25% de chance de esquivar de ataques e então realizar um contra-ataque que causa 30% do dano desta carta.",
+    "sourceEffectHash": "5543d5d2f0c04d8544d2bb4ca2c4ed2981c25d1ad01714e55c90aeef8eed6811",
+    "sourceNameHash": "f4e4aa1058df87c8e9cb6d7105447afb3c090abcdb514f24d8ed4c8f1eb058d8"
+  },
+  "Biscuit Warrior": {
+    "ability": "Rajada de biscoitos",
+    "effect": "A cada 10% de vida que esta carta perde, invoca um soldado que causa 25% de dano adicional após esta carta atacar.",
+    "sourceEffectHash": "4ece350d2bfc1ddf2ffe5c970e789b3a72e9a1aefdd3a1e90c97bd2df6d8c686",
+    "sourceNameHash": "25fcace4aa8108129d538b95e34481d0dad24552a6227cd7420697599ffe71ea"
+  },
+  "Fallen Knight": {
+    "ability": "Colheita",
+    "effect": "Quando a carta de suporte é derrotada, todos os aliados recebem um fortalecimento equivalente a 15% da vida máxima e do dano da carta apoiada.",
+    "sourceEffectHash": "c77f344ee8290c7de7662fe2291b137df9e7c7a2c6e2d1e067364fa1ed4b1dde",
+    "sourceNameHash": "c91ab8b61d373c0cb1cce94713f161e259f77172c8c08467ecacd138169ea364"
+  },
+  "Orb of Dominance": {
+    "ability": "Dominação",
+    "effect": "Ao entrar em campo, se o oponente tiver menos dano que você, desativa a habilidade dele por 2 turnos e aumenta seu dano em 20%.",
+    "sourceEffectHash": "55155e46b64cdd30d9884ed8301b8f9332e5cb624141e88ac30dcda23ca6c560",
+    "sourceNameHash": "ef62f88903cc48cb104d3f9e79dcf1f3a39c4282d18d25b2bec5b387e5b64ca0"
+  },
+  "Six Paths of Pain": {
+    "ability": "Shinra Tensei",
+    "effect": "Após esta carta ser derrotada, ativa uma tempestade que causa dano equivalente a 10% da vida máxima de um oponente depois que um aliado ataca.",
+    "sourceEffectHash": "a3880439d825d1b82bb5ec3e18885c75bb9198efa806604c35ef189285835759",
+    "sourceNameHash": "b6221584964115d0b1e9fa9cbe1c567d2f9edf1e088ce98ff24fc315ac09909e"
+  },
+  "Armored Giant": {
+    "ability": "Escudo titã",
+    "effect": "Qualquer carta jogada após esta recebe um escudo que a protege de ser atingida uma vez ao entrar em campo.",
+    "sourceEffectHash": "4f53e329560c3196443c47e80b2aeeb10f76df4ad89066a7b57c2774790d8393",
+    "sourceNameHash": "f8e79ae675b18c4a9013ea9734948c2a3c1aac788c0d9b440309c4ff1e0e726a"
+  },
+  "Fox Cloak": {
+    "ability": "Fúria das nove caudas",
+    "effect": "Quando a carta apoiada está com menos de 50% de vida, aplica uma queimadura que causa dano igual a 3.5% da vida máxima e é transferida entre cartas.",
+    "sourceEffectHash": "a87ccca058debac4d222d611dc2bc16fef25fdb9db82a457db1ac5d04327b65a",
+    "sourceNameHash": "d10b6c78ac696384d2f7efdc6a24c8bcac4c066b839b284352a42fc3a098809a"
+  },
+  "Defense Force Suit": {
+    "ability": "Aumento de poder",
+    "effect": "Ao entrar em campo, a carta apoiada ganha +55% de vida máxima, imunidade a atordoamentos e 10% de redução de dano, mas não pode mais ser curada.",
+    "sourceEffectHash": "1b18cb7fab3167af55c09aecf8b6eb13251bfdc07498fdf554a19829fdd9f3bb",
+    "sourceNameHash": "8a35b62f07d7b0d5a2b02511ebabbff06ccb3edf9ef5af6adc0a9b153157eced"
+  },
+  "White Flame Pillar": {
+    "ability": "Pilar do castigo",
+    "effect": "Após cada ataque, libera uma aura que faz a carta inimiga atacar o próximo aliado dela, causando 30% do próprio dano.",
+    "sourceEffectHash": "c7b1ee604134ac41eae14e2b91ae2b7d3ef741ed517142666f2fcfdb656a3317",
+    "sourceNameHash": "2463de5e62196bf67e8cde8c6f118dc691833d90b832f3827fbb84ecdc651587"
+  },
+  "Awakened Earth's Strongest": {
+    "ability": "Explosão Kamehameha",
+    "effect": "Atinge um número aleatório de inimigos da equipe, causando 5% de dano.\n\nPara cada inimigo atingido, o dano desta carta aumenta em 5%.",
+    "sourceEffectHash": "6bbf88f5c25a3c84a343eabf3e977a9ebc8e61f6617b7a5fe3f9d79bce9154c9",
+    "sourceNameHash": "a6f99b2ce80d6f123279627d33365a2f31dc82bde14f4854158ade190706e820"
+  },
+  "Combat Giant": {
+    "ability": "Fúria do titã",
+    "effect": "Na primeira vez que esta carta recebe um golpe fatal, transforma-se e revive com 250% da vida máxima, ganhando um fortalecimento de 35% no dano.",
+    "sourceEffectHash": "47b6386db0851f2f88c8c8d069314e17cc1febb582febe2e65044643b3c26a16",
+    "sourceNameHash": "d1060ab35b821f0e5536b340d5908f739dba5e5965deffcea535324f364b5aba"
+  },
+  "Final Shinigami": {
+    "ability": "Mugetsu interior",
+    "effect": "Revive esta carta com 20% de vida após morrer.\n\nCada aliado derrotado concede a esta carta mais 20% de vida quando ela revive.",
+    "sourceEffectHash": "ad969aaa04931a4b38fb59d88794d3df2e234fe84f14fe6ce00d945a4932186f",
+    "sourceNameHash": "c9244b867564499a9fa5d1f1d78aaae08744bb53b5a04666be3d2f2c8ac5becc"
+  },
+  "Blade Warrior": {
+    "ability": "Golpe de precisão",
+    "effect": "Ao entrar em campo, concede a todos os aliados um fortalecimento que aumenta o dano em 20%.\n\nPara cada aliado fortalecido, esta carta ganha 15% de dano.",
+    "sourceEffectHash": "c6b2188904aa9b4ab9420c2710e687f7db363b2cc1feca13c71d1f89553175c3",
+    "sourceNameHash": "321dab4b473bf5c5ad3b195546901a6a660aecab4496e22043b70fe623141cc1"
+  },
+  "Cursed Doll": {
+    "ability": "Martelo ressonante",
+    "effect": "50% de chance de absorver 25% dos atributos do oponente após atacar.\n\nOs fortalecimentos não podem exceder +250% dos atributos base desta carta.",
+    "sourceEffectHash": "5d80a4da69ec0ad420a4372fe65046eac9f0e63a069638641423dc37c164fd2e",
+    "sourceNameHash": "d4e62fb7fff320fd4325ecde9625f3cefee70e1f47a60145529748b5ad5c9144"
+  },
+  "Survey Commander": {
+    "ability": "Vantagem tática",
+    "effect": "Ao entrar em campo, concede a todos os aliados um fortalecimento que aumenta o dano em 20%.\n\nPara cada aliado fortalecido, esta carta ganha 15% de dano.",
+    "sourceEffectHash": "c6b2188904aa9b4ab9420c2710e687f7db363b2cc1feca13c71d1f89553175c3",
+    "sourceNameHash": "aecea8ea28138437fedbc681b228578485a372a77cc7c0d5a2a7cf408af0c83b"
+  },
+  "Truck-Kun": {
+    "ability": "Acidente em alta velocidade",
+    "effect": "Se a carta apoiada for derrotada e a carta inimiga estiver com menos de 30% da vida máxima, o inimigo é derrotado automaticamente.",
+    "sourceEffectHash": "22a59c1848354ec9253d33dc23764d7c921a5003a31a0321f636c71a62d580d7",
+    "sourceNameHash": "d48462fd9dd825726bc2b91402102b35017706e9cd12900a97dba18fd0234456"
+  },
+  "Stone Hashira": {
+    "ability": "Respiração da pedra",
+    "effect": "Sempre que é atacada, esta carta tem 40% de chance de transferir para o inimigo quaisquer efeitos presentes de queimadura, atordoamento ou desativação de habilidade.",
+    "sourceEffectHash": "c1ef5ad66301282932953025ed6c08d9bb885773c3dd06571494e60563996dea",
+    "sourceNameHash": "94288b3c9e3e320ec2abca0917d8303c8201a7f8bccf3cfaede94f4e622043c7"
+  },
+  "Earthbound Titan": {
+    "ability": "Reforço terrestre",
+    "effect": "Esta carta absorve 40% do dano causado aos aliados fora de campo.\n\nAo entrar em campo, causa dano ao oponente ativo equivalente a 65% da vida perdida dele.",
+    "sourceEffectHash": "77b17dddd627ec5e9fa1c47549d6eb2d1ef4219a8a17693b356c7af47cabb753",
+    "sourceNameHash": "3b7847395ed338c684a0e288b10e1ef294ca41fa86e36ccbd3221c87b2904710"
+  },
+  "Kaiju Beast": {
+    "ability": "Fisiologia instável",
+    "effect": "A cada turno, dispara uma explosão que causa 120% de dano em troca de 50% de vida.\nAo morrer, explode causando dano equivalente a 120% da vida máxima ao oponente ativo.",
+    "sourceEffectHash": "c292e68cf225e54af749b1f7a8dacc4d53e43d2232d1d7d6faf24a7b80492a4c",
+    "sourceNameHash": "4f46d74f2b7dcf6a251ee1a767df1f5c8edb76d36d7707c5e473f56b3b73ff13"
+  },
+  "Snake Empress": {
+    "ability": "Olhar do amor",
+    "effect": "Sempre que esta carta é atacada, ganha uma carga. Ao atingir 3 cargas, recupera 40% da vida máxima e congela o oponente por 2 turnos.",
+    "sourceEffectHash": "ac5907a098e75829cb918f0ee7c1b1ce28c479a3d05e3c42d8f78ea6b5511316",
+    "sourceNameHash": "e0dc977dc4224a9605313ced922400312843842ee74f1215518009caa0561faa"
+  },
+  "White Dragon Emperor": {
+    "ability": "Divisão divina",
+    "effect": "Sempre que esta carta é atacada, ganha uma carga. Ao atingir 3 cargas, recupera 40% da vida máxima e congela o oponente por 2 turnos.",
+    "sourceEffectHash": "ac5907a098e75829cb918f0ee7c1b1ce28c479a3d05e3c42d8f78ea6b5511316",
+    "sourceNameHash": "e59a5e0a6db76db0450ff2fdb2df1e5872e0b1e3468d44f89def6f6f961773c2"
+  },
+  "Beast Contract": {
+    "ability": "Invocador de feras",
+    "effect": "Após receber dano, há 30% de chance de a fera realizar um contra-ataque que causa dano equivalente a 20% da vida máxima do oponente.",
+    "sourceEffectHash": "6c0cdd73a3297cd99f3ba4d1b662074767d7b2d80ca6878f97738f280ec579fa",
+    "sourceNameHash": "654ec38498363b1229e2d04d9466230bb31f8ef2c8d5fdd8420ee20214e13f61"
+  },
+  "Juice Queen": {
+    "ability": "Explosão refrescante",
+    "effect": "Quando esta carta é atacada, o inimigo perde 5% de vida.\n\nEsta carta ganha dano equivalente à vida drenada do oponente.",
+    "sourceEffectHash": "7dd3c1bf4f1d3701243491b80bbd471fc77315e3bc0716d1c23bc15372629fc2",
+    "sourceNameHash": "4cb4c457518e3135a693fe4149513e1af847ef80b72d8143034b95b5d7e75fc2"
+  },
+  "Binding Vow": {
+    "ability": "Conhecimento de feitiçaria",
+    "effect": "Ao receber o primeiro golpe fatal, revive com 85% de vida em troca de 25% do próprio dano.\n\n(Esta habilidade de suporte só pode ser usada uma vez.)",
+    "sourceEffectHash": "c8755223068ccca6959cdf4010a291697968ccfde3ff856d8b8c741be7f3e411",
+    "sourceNameHash": "dfd076dea1f4a2970e6dbb8743d9ed425c4e5df26907db4983a0c88f91174d15"
+  },
+  "Undead Actor": {
+    "ability": "Buraco negro",
+    "effect": "Quando um inimigo é derrotado por esta carta, 25% dos atributos dele são absorvidos e distribuídos igualmente entre todos os membros vivos da equipe.",
+    "sourceEffectHash": "d76218f794d46ba94df26c9a1e59823282ee2f1e50f99d62f849fc09f279fd27",
+    "sourceNameHash": "fd0c0ca7d1b7064bec5e8cd0c749f37b98522e3164a20062da7bf72c8da45d19"
+  },
+  "Bald Hero": {
+    "namePt": "Herói Careca",
+    "ability": "Soco único",
+    "effect": "5% de chance de causar dano equivalente à vida máxima do oponente. (Só pode ser ativada uma vez entre todos os membros da equipe com esta habilidade.)",
+    "sourceEffectHash": "f3b2906661637f21a15d741a6cabad64c65d94fe6ce15788742b55e402b9a9c5",
+    "sourceNameHash": "bcddcab0122c71105f9ce36d0719610d562a75fb2bb4af0c0f6278bc4c0c9256"
+  },
+  "Last Avenger": {
+    "ability": "Nitjutsu",
+    "effect": "Ao entrar em campo, golpeia o inimigo causando 200% de dano e o atordoa por 1 turno.\n\nQuaisquer tentativas de aplicar queimadura são anuladas e refletidas de volta com 50% do poder.",
+    "sourceEffectHash": "5a8be7be9cb8a53bb84252ce6bef1b3857d91f381c108924ce9711697df91238",
+    "sourceNameHash": "019e540b99fea645036931f4d3fdbe3ff833058aec895bc97693b56ed66fb7b2"
+  },
+  "Red Thorn": {
+    "ability": "Fragmento vermelho",
+    "effect": "Ao entrar em campo, a carta apoiada tem 50% de chance de esquivar dos primeiros 2 ataques e ganha um aumento de 15% no dano enquanto a esquiva está ativa.",
+    "sourceEffectHash": "8ac443eeb3085a2335966249f12be63468621ae8972178fe6fa14b4795e790fd",
+    "sourceNameHash": "5736d593b1812a2cd17003678594d0b4cb7b6488247bc2a67dd3cbcd0d18ff0b"
+  },
+  "Undead General": {
+    "ability": "Vínculo sepulcral do general",
+    "effect": "Esta carta pode reviver até 2 vezes, exceto se for derrotada por dano de queimadura. Cada reviver concede a esta carta 25% mais vida e dano.",
+    "sourceEffectHash": "8772796c145b401efe4f585ccc14784b38f2ebed5e712113643c4a59119729d8",
+    "sourceNameHash": "8be0a99d872c34a02803bbdf37e039d25fec077d596abcb6ea75aa5bb3e5a870"
+  },
+  "Awakened Limitless Master": {
+    "ability": "200% Purple",
+    "effect": "Ao entrar em campo, pula o primeiro ataque para realizar um encantamento.\n\nNo segundo turno, dispara Purple máximo, atingindo todas as cartas inimigas com 50% de dano.",
+    "sourceEffectHash": "5213d72a34d6058ffbb5e4f5d066058ee965f1f81c456fb93c63a7e8b3c0063b",
+    "sourceNameHash": "63f95ff9f794da5d782d6968544ffc9e2e531ebbb062a8f0b95a7212fb6e93b0"
+  },
+  "Red Dragon Emperor": {
+    "ability": "Fortalecimento divino",
+    "effect": "Aumenta o ataque desta carta em 10% a cada turno.\n\nSe White Dragon Emperor estiver na equipe, esse efeito aumenta para 20% a cada turno.",
+    "sourceEffectHash": "4a93ae54c13c50794504e8b57d9329abfb6d45bb8e8a728e91a739f2464cc31c",
+    "sourceNameHash": "e6cf902b28b4406187605f729b10e3533ef9b7ea400943cb0a302aa65a3c18b5"
+  },
+  "Love Hashira": {
+    "ability": "Corte de fita",
+    "effect": "Realiza aleatoriamente de 3 a 5 cortes, causando 30% de dano por corte.\n\nSe esta carta realizar 5 cortes, aplica sangramento de 5% da vida máxima por 2 turnos.",
+    "sourceEffectHash": "575f4efee2bac8c07d54a509d3e09e1b49b82e526acfe865a47ac0b829ef69de",
+    "sourceNameHash": "93968cead4ecc71a9c50949eb65dd3bbcd0e9162cfca4f2aa03d72c6b68d486e"
+  },
+  "Cat Burglar": {
+    "ability": "Tempo do trovão",
+    "effect": "25% de chance de invocar um raio após cada ataque, desativando a habilidade de uma carta inimiga por 1 turno e causando dano equivalente a 10% do próprio dano.",
+    "sourceEffectHash": "09027928a0673e3a1018ad7f34407f5df01f3f474407a4e6bd91ff8dcef7bcf3",
+    "sourceNameHash": "3e730825a16bb4848f6936459c93c621e68309726807ca00b7b09fbe5a9bedb9"
+  },
+  "Vorpal Soul": {
+    "ability": "Atordoamento ofuscante",
+    "effect": "No primeiro ataque da carta apoiada, dispara uma granada de luz que tem 40% de chance de atordoar por 2 turnos, ou por um turno se a verificação de sorte falhar.",
+    "sourceEffectHash": "911f2b045eae2993ba8d7411d5b8a582f66c186e5e40d1062df55ff3699d82ce",
+    "sourceNameHash": "a2670ca0d2efebf1e05e00e388e3b2b1ed44f07be8071bfda7c47638e130b048"
+  },
+  "Vase of Greed": {
+    "ability": "Ganância imortal",
+    "effect": "25% de chance de aumentar a vida e o dano de todos os membros vivos da equipe em 15% após atacar.\n\n(Esta habilidade só pode ser ativada 10 vezes.)",
+    "sourceEffectHash": "a5b4f3a6e1098d40f0346bebc560123695b154001d40f09b17d3180eda943978",
+    "sourceNameHash": "7cb4c98ceaa1363b29839c3aced40882ffb8a097df5daf6a7932a5ded623042e"
+  },
+  "Flame Paladin": {
+    "ability": "Imaginação sem limites",
+    "effect": "Ao enfrentar qualquer carta com “Dragon”, “Villain” ou “King” no nome, esta carta ganha 3x atributos e reduz os atributos do oponente em 25%.",
+    "sourceEffectHash": "b9a810b4a9620b5b700bb89059073f897151ae948076e7184e9f530a5c514065",
+    "sourceNameHash": "fc8d00f62f52035c594dfed7e882dd20b05f9942367f0cbb264474e1a2b70359"
+  },
+  "Harmonious Soul": {
+    "ability": "Amplificação de ressonância",
+    "effect": "Ao entrar em campo, se os atributos do oponente excederem 125% do valor base, absorve 60% do excedente e o adiciona permanentemente à carta de suporte.",
+    "sourceEffectHash": "d2d206ad9e997001144202533ebd515c946afb4b9d1d195bf816f99ed32e5e81",
+    "sourceNameHash": "12d9905d265bd1b34ad7eb0512ddea7a019bbda18ef64beb6afbfe9f32ab7794"
+  },
+  "King of Curses": {
+    "ability": "Corte amaldiçoado",
+    "effect": "Esta carta tem 25% de chance de cancelar o ataque inimigo e então contra-atacar com 5 cortes, cada um causando dano equivalente a 10% da vida máxima desta carta.",
+    "sourceEffectHash": "147cc9c2dce0dfa40d2eb6527c9c6dc1bef1b1f86b5fd7e10c7da54b38d5553c",
+    "sourceNameHash": "59753955c58d04d632c3e0fd7134cd624cb7b0af5bd07a197de94d6a8f424bcb"
+  },
+  "Forest Clones": {
+    "ability": "Explosão em cadeia",
+    "effect": "Esta carta explode ao morrer, causando 120% do próprio dano.\n\nPara cada Forest Clone na equipe além do usuário, a porcentagem aumenta em 100%.",
+    "sourceEffectHash": "ab6e4d7d4c765bf53862762a03ef2804d8bf66a4e137d59bfdc33993f9a5434f",
+    "sourceNameHash": "89f59ee8e6a7bdc6401e2089381bf35c995fae12ec575617c77108a8e10b298f"
+  },
+  "White Beast": {
+    "ability": "Sentido do predador",
+    "effect": "Quando o oponente entra em campo, a carta apoiada tem 40% de chance de atacar imediatamente causando 50% de dano e então reduzir os atributos do alvo em 25% por 1 turno.",
+    "sourceEffectHash": "6b13b47105cbb1403ebfc907e47d318af8e68720372da4a54c6d8c235cd05602",
+    "sourceNameHash": "d334bf4a2a44bf538c87baac80ab2b069c62f4314c3977b32d08d43889a2b0ed"
+  },
+  "Thunder Demon": {
+    "ability": "Surto elétrico",
+    "effect": "30% de chance de causar 10% de dano a um número de inimigos entre 1 e 4 antes de cada turno.\n\nPara cada inimigo atingido por esta habilidade, o dano desta carta aumenta em 5%.",
+    "sourceEffectHash": "a023e16be4352a06a726ff31eff44740e70912dade979ccdc8d317f2cf949703",
+    "sourceNameHash": "75c7704c1644a1633dd4a41c79caac4fba22f536048aa0c02e675a323f478e44"
+  },
+  "Princess of Light": {
+    "ability": "Rejeitar",
+    "effect": "Em campo ou fora dele, esta carta tem 85% de chance de bloquear uma tentativa de cura inimiga até 12 vezes, ou bloquear um reviver inimigo até 4 vezes.",
+    "sourceEffectHash": "5a0b8133404cb8d5eb2f2b82543dfd102695fe941bb548e7be543174c8be9c1a",
+    "sourceNameHash": "ab604a360777735fe2993aec7d4ffae415f1515b0a4c989269603fd3d5c07b61"
+  },
+  "Shadow Ant": {
+    "ability": "Skreeeeee",
+    "effect": "Ao entrar em campo, causa dano equivalente a 75% da vida máxima desta carta.\n\nEsta carta ganha um aumento de 50% nos atributos se estiver na mesma equipe que Awakened Shadow Monarch. Esse aumento não acumula.",
+    "sourceEffectHash": "852afef2b03fb1dae2bfe48ace81fa5477521c9b4b7ffa7931a8ccf7673def53",
+    "sourceNameHash": "aa55f209ea3397cb19327df0b8ace6d99ea0a1b34a09f7d2368cf76ec34ce797"
+  },
+  "Crimson Empress": {
+    "ability": "Tentação",
+    "effect": "Tem 40% de chance de possuir o oponente após ser atacada, fazendo com que ele ataque uma carta aleatória da própria equipe com 60% do próprio dano.",
+    "sourceEffectHash": "4585f5c6dfbb83f0a604d7b239306617f07b18efa6dc5f9b25922961f497180a",
+    "sourceNameHash": "472f50f62c82089c0d50baa218635f3214bbef1e2eb24fc259ec1761a6a9eb19"
+  },
+  "Deranged Elder Assassin": {
+    "ability": "Mergulho do dragão",
+    "effect": "Faz chover de 5 a 25 lanças de dragão quando esta carta entra na batalha.\n\nCada lança causa dano equivalente a 3.5% do dano desta carta a todos os inimigos da equipe adversária.",
+    "sourceEffectHash": "6a083441a0feb51bfb66ef448f7ca9f44c88bc4c83a629e4581c96f5a85e1d35",
+    "sourceNameHash": "1819374368176e37311dd8594dd6f02938b1c10d1151c2be6942a3618463121a"
+  }
+}

@@ -1,0 +1,1085 @@
+{
+  "generatedAt": "2026-12-03T17:36:21.476Z",
+  "discovered": 628,
+  "imported": 627,
+  "fullyValidated": 0,
+  "translated": 310,
+  "pendingTranslations": 317,
+  "translationDrafts": 316,
+  "byCategory": {
+    "2025 Christmas Event Card": 5,
+    "6.0 Dungeon Event Card": 6,
+    "7.2 Dungeon Event Card": 6,
+    "9.2 Dungeon Event Card": 4,
+    "Battle Pass Exclusive Cards": 8,
+    "Boss Card": 2,
+    "Boss Cards": 130,
+    "Character Quests Cards": 17,
+    "Cyberpunk Event Cards": 5,
+    "Dungeon Mode Craftable Cards": 16,
+    "Event Card": 1,
+    "Guild Boss Event Cards": 1,
+    "Invasion Mode Craftable Cards": 16,
+    "Limited Event Card": 60,
+    "Limited Moon Cycle Cards": 5,
+    "Limited-Time Eclipse Moon Cycle Card": 1,
+    "Limited-Time Halloween Moon Cycle Card": 5,
+    "Limited-Time Heavenly Moon Cycle Card": 4,
+    "Limited-Time Inferno Moon Cycle Card": 1,
+    "Limited-Time Monarch Moon Cycle Card": 2,
+    "Limited-Time Tsukuyomi Moon Cycle Card": 1,
+    "Lost Banner Cards": 35,
+    "Moon Cycle Cards": 46,
+    "Pack-Specific Cards": 74,
+    "Raid Mode Boss Cards": 13,
+    "Regular Cards": 77,
+    "Regular Support Cards": 62,
+    "Skill Transformed Card": 12,
+    "Story Mode Enemy Card": 3,
+    "Summon Card": 5,
+    "Summoned Card": 28,
+    "Support Card": 9,
+    "Towers Craftable Cards": 50,
+    "Transformed Card": 7,
+    "Unobtainable Cards": 87,
+    "World Boss Event Cards": 9
+  },
+  "collections": 62,
+  "packs": 10,
+  "franchises": 0,
+  "events": 10,
+  "seasons": 7,
+  "images": 627,
+  "imageAccess": "URLs documentadas na API. O CDN respondeu HTTP 403 no teste de 02/12/2026; as artes não puderam ser exibidas neste ambiente. Não houve tentativa de contornar o bloqueio.",
+  "localImages": 19,
+  "incompleteCards": 627,
+  "missingFields": {
+    "effects": 9,
+    "obtainment": 1,
+    "franchise": 627,
+    "chance": 627,
+    "image": 0
+  },
+  "numericMismatches": [],
+  "failedPages": [],
+  "excluded": [
+    {
+      "name": "Cheese",
+      "sourceUrl": "https://anime-card-clash-official.fandom.com/wiki/Card_Index_-_Cheese",
+      "reason": "A própria Wiki informa que esta é uma carta de meme que não existe no jogo."
+    }
+  ],
+  "unresolved": [
+    "Card Index - Ghoul Soldier"
+  ],
+  "coverage": "Cruzamento do índice, de todas as páginas públicas do namespace principal, redirecionamentos, templates de ficha, categorias e metadados de imagens pela API MediaWiki. Páginas de skin/borda não foram convertidas em cartas independentes. Não comprova cobertura de todas as cartas do jogo. Valores não documentados permanecem nulos; franquias exigem associação confirmada. Disponibilidade reflete a documentação, não uma consulta ao jogo.",
+  "inconsistencies": [
+    {
+      "id": "acc-1333",
+      "name": "7-Star Hunter",
+      "issues": [
+        "Divergência na fonte (Gold): raridade 22,500,000,000 na ficha e 225,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3251",
+      "name": "Abyssal Tyrant",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 12,000,000,000 na ficha e 13,500,000,000 na tabela.",
+        "Divergência na fonte (Gold): raridade 1,200,000,000,000 na ficha e 1,350,000,000,000 na tabela.",
+        "Divergência na fonte (Rainbow): raridade 120,000,000,000,000 na ficha e 135,000,000,000,000 na tabela.",
+        "Divergência na fonte (Secret): raridade 12,000,000,000,000,000 na ficha e 13,500,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2756",
+      "name": "Arcane Golem",
+      "issues": [
+        "Efeito da habilidade não localizado na página."
+      ]
+    },
+    {
+      "id": "acc-4182",
+      "name": "Ascended Earth's Strongest",
+      "issues": [
+        "Divergência na fonte (Basic): vida 24.47K na ficha e 23.78K na tabela."
+      ]
+    },
+    {
+      "id": "acc-4858",
+      "name": "Awakened Chimera Ant King",
+      "issues": [
+        "Divergência na fonte (Secret): dano 993.28K na ficha e 993.22K na tabela."
+      ]
+    },
+    {
+      "id": "acc-1406",
+      "name": "Awakened Crow Master",
+      "issues": [
+        "Divergência na fonte (Gold): vida 37.49K na ficha e 76.81K na tabela.",
+        "Divergência na fonte (Rainbow): vida 149.95K na ficha e 37.49K na tabela."
+      ]
+    },
+    {
+      "id": "acc-3984",
+      "name": "Awakened Cursed Fist",
+      "issues": [
+        "Divergência na fonte (Rainbow): dano 231.14K na ficha e 237.81K na tabela.",
+        "Divergência na fonte (Secret): dano 924.54K na ficha e 951.23K na tabela.",
+        "Divergência na fonte (Secret): vida 1.85M na ficha e 1.9M na tabela."
+      ]
+    },
+    {
+      "id": "acc-1512",
+      "name": "Awakened Dark Avenger",
+      "issues": [
+        "Divergência na fonte (Secret): dano 23.81K na ficha e 21.38K na tabela."
+      ]
+    },
+    {
+      "id": "acc-3771",
+      "name": "Awakened Demon Bull",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 225,000,000,000,000 na ficha e 22,500,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1509",
+      "name": "Awakened Galactic Tyrant",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 100,000,000,000 na ficha e 10,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4361",
+      "name": "Awakened Irregular",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 22,500,000,000 na ficha e 27,500,000,000 na tabela.",
+        "Divergência na fonte (Rainbow): raridade 275,000,000,000,000 na ficha e 27,500,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1386",
+      "name": "Awakened Limitless Master",
+      "issues": [
+        "Divergência na fonte (Basic): dano 2.55K na ficha e 6.49K na tabela.",
+        "Divergência na fonte (Basic): vida 5.1K na ficha e 12.97K na tabela.",
+        "Divergência na fonte (Gold): dano 10.2K na ficha e 25.94K na tabela.",
+        "Divergência na fonte (Gold): vida 20.4K na ficha e 51.89K na tabela.",
+        "Divergência na fonte (Rainbow): dano 40.8K na ficha e 103.78K na tabela.",
+        "Divergência na fonte (Rainbow): vida 81.6K na ficha e 207.55K na tabela.",
+        "Divergência na fonte (Secret): dano 163.2K na ficha e 415.1K na tabela.",
+        "Divergência na fonte (Secret): vida 326.4K na ficha e 830.21K na tabela."
+      ]
+    },
+    {
+      "id": "acc-3881",
+      "name": "Awakened Soul King",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 225,000,000,000,000 na ficha e 22,500,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1631",
+      "name": "Awakened Wild Hunter",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 250.000 na ficha e 250,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3772",
+      "name": "Awakened Wizard King",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 15,00,000,000 na ficha e 15,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1765",
+      "name": "Bald Hero",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 10,000,000,000 na ficha e 10,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1557",
+      "name": "Bamboo Demon",
+      "issues": [
+        "Divergência na fonte (Basic): dano 88 na ficha e 363 na tabela.",
+        "Divergência na fonte (Basic): vida 176 na ficha e 726 na tabela.",
+        "Divergência na fonte (Gold): dano 352 na ficha e 1.45K na tabela.",
+        "Divergência na fonte (Gold): vida 704 na ficha e 2.9K na tabela.",
+        "Divergência na fonte (Rainbow): dano 1.41K na ficha e 5.81K na tabela.",
+        "Divergência na fonte (Rainbow): vida 2.82K na ficha e 11.62K na tabela.",
+        "Divergência na fonte (Secret): dano 5.63K na ficha e 23.23K na tabela.",
+        "Divergência na fonte (Secret): vida 11.26K na ficha e 46.46K na tabela."
+      ]
+    },
+    {
+      "id": "acc-1777",
+      "name": "Black Flame",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 500,000,000,000 na ficha e 500,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4360",
+      "name": "Black Snakehead",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 220,000,000,000,000 na ficha e 22,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3880",
+      "name": "Blood Demon Triad",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 125,000,000,000,000 na ficha e 12,500,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1774",
+      "name": "Blue Slime",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 100,000,000,000 na ficha e 100,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1505",
+      "name": "Body Switcher",
+      "issues": [
+        "Divergência na fonte (Basic): dano 564 na ficha e 472 na tabela.",
+        "Divergência na fonte (Basic): vida 1.13K na ficha e 943 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4039",
+      "name": "Bomb Fiend",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 17,500,000,000 na ficha e 1,750,000,000 na tabela.",
+        "Divergência na fonte (Gold): raridade 1,750,000,000,000 na ficha e 17,500,000,000,000 na tabela.",
+        "Divergência na fonte (Secret): raridade 1,750,000,000,000,000 na ficha e 17,500,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3879",
+      "name": "Bone Demon Triad",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 140,000,000,000,000 na ficha e 14,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3773",
+      "name": "Bull Captain",
+      "issues": [
+        "Divergência na fonte (Gold): raridade 1,750,600,000,000 na ficha e 1,750,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3774",
+      "name": "Bull Vice Captain",
+      "issues": [
+        "Divergência na fonte (Gold): raridade 1,750,600,000,000 na ficha e 1,750,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1793",
+      "name": "Cifer",
+      "issues": [
+        "Divergência na fonte (Gold): dano 19.46K na ficha e 19.44K na tabela.",
+        "Divergência na fonte (Gold): vida 37.47K na ficha e 37.48K na tabela.",
+        "Divergência na fonte (Rainbow): dano 77.84K na ficha e 77.76K na tabela.",
+        "Divergência na fonte (Rainbow): vida 149.88K na ficha e 149.92K na tabela.",
+        "Divergência na fonte (Secret): dano 311.36K na ficha e 311.04K na tabela.",
+        "Divergência na fonte (Secret): vida 599.52K na ficha e 599.68K na tabela."
+      ]
+    },
+    {
+      "id": "acc-1488",
+      "name": "Compass Demon",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 40,000,000,000 na ficha e 400,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2879",
+      "name": "Crystalized Shell",
+      "issues": [
+        "Efeito da habilidade não localizado na página."
+      ]
+    },
+    {
+      "id": "acc-4499",
+      "name": "Cyber Choom",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 200,000,000,000,000 na ficha e 20,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4500",
+      "name": "Cyber Hunter",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 275,000,000,000,000 na ficha e 27,500,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4502",
+      "name": "Cyber Mercenary",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 225,000,000,000,000 na ficha e 22,500,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4503",
+      "name": "Cyber Smasher",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 300,000,000,000,000 na ficha e 30,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4504",
+      "name": "Cyber Strategist",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 250,000,000,000,000 na ficha e 25,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2354",
+      "name": "Defense Force Suit",
+      "issues": [
+        "Marcação de links inconsistente na fonte; conteúdo preservado para revisão."
+      ]
+    },
+    {
+      "id": "acc-3877",
+      "name": "Demon Empress",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 160,000,000,000,000 na ficha e 16,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3876",
+      "name": "Demon Monarch",
+      "issues": [
+        "Marcação de links inconsistente na fonte; conteúdo preservado para revisão.",
+        "Divergência na fonte (Rainbow): raridade 180,000,000,000,000 na ficha e 18,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4744",
+      "name": "Deranged Ghoul",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 200,000,000,000,000 na ficha e 250,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3383",
+      "name": "Dimensional Manipulator",
+      "issues": [
+        "Divergência na fonte (Gold): raridade 1,750,600,000,000 na ficha e 1,750,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3875",
+      "name": "Disgraced Sorcerer",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 17,500,000,000 na ficha e 1,750,000,000 na tabela.",
+        "Divergência na fonte (Gold): raridade 1,750,000,000,000 na ficha e 17,500,000,000,000 na tabela.",
+        "Divergência na fonte (Secret): raridade 1,750,000,000,000,000 na ficha e 17,500,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2752",
+      "name": "Divine Dog",
+      "issues": [
+        "Efeito da habilidade não localizado na página."
+      ]
+    },
+    {
+      "id": "acc-3308",
+      "name": "Dragon Tyrant",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 120,000,000,000,000 na ficha e 100,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2755",
+      "name": "Earth Golem",
+      "issues": [
+        "Efeito da habilidade não localizado na página."
+      ]
+    },
+    {
+      "id": "acc-2881",
+      "name": "Earthbound Golem",
+      "issues": [
+        "Efeito da habilidade não localizado na página."
+      ]
+    },
+    {
+      "id": "acc-4388",
+      "name": "Eleventh Slayer",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 245,000,000,000,000 na ficha e 24,500,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3775",
+      "name": "Elf Prodigy",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 200,000,000,000,000 na ficha e 20,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2890",
+      "name": "Envious Sin",
+      "issues": [
+        "Divergência na fonte (Secret): raridade 9,50,000,000,000,000 na ficha e 9,500,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1769",
+      "name": "Esper Prodigy",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 20,000,000,000 na ficha e 20,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1780",
+      "name": "Eternal Mage",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 2,500,000,000,000 na ficha e 2,500,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2751",
+      "name": "Fairy Knight",
+      "issues": [
+        "Efeito da habilidade não localizado na página."
+      ]
+    },
+    {
+      "id": "acc-4033",
+      "name": "Fear of Hell",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 17,500,000,000 na ficha e 1,750,000,000 na tabela.",
+        "Divergência na fonte (Gold): raridade 1,750,000,000,000 na ficha e 17,500,000,000,000 na tabela.",
+        "Divergência na fonte (Secret): raridade 1,750,000,000,000,000 na ficha e 17,500,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2754",
+      "name": "Flame Golem",
+      "issues": [
+        "Efeito da habilidade não localizado na página."
+      ]
+    },
+    {
+      "id": "acc-4753",
+      "name": "Flame Tyrant",
+      "issues": [
+        "Divergência na fonte (Basic): dano 464 na ficha e 1.2K na tabela.",
+        "Divergência na fonte (Basic): vida 928 na ficha e 2.4K na tabela.",
+        "Divergência na fonte (Gold): dano 1.86K na ficha e 4.8K na tabela.",
+        "Divergência na fonte (Gold): vida 3.71K na ficha e 9.61K na tabela.",
+        "Divergência na fonte (Rainbow): dano 7.42K na ficha e 19.22K na tabela.",
+        "Divergência na fonte (Rainbow): vida 14.85K na ficha e 38.43K na tabela.",
+        "Divergência na fonte (Secret): dano 29.7K na ficha e 76.86K na tabela.",
+        "Divergência na fonte (Secret): vida 59.39K na ficha e 153.73K na tabela."
+      ]
+    },
+    {
+      "id": "acc-3260",
+      "name": "Forest Clones",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 1,000,000,000,000 na ficha e 1,000,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1775",
+      "name": "Forest Sage",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 300,000,000,000 na ficha e 300,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-index-d36d0e5488a6",
+      "name": "Ghoul Soldier",
+      "issues": [
+        "Carta documentada apenas no índice. A página individual não existe ou não foi encontrada."
+      ]
+    },
+    {
+      "id": "acc-2887",
+      "name": "Gluttonous Sin",
+      "issues": [
+        "Divergência na fonte (Basic): dano 9.44K na ficha e 9.64K na tabela.",
+        "Divergência na fonte (Basic): vida 18.88K na ficha e 19.28K na tabela.",
+        "Divergência na fonte (Gold): dano 37.77K na ficha e 38.57K na tabela.",
+        "Divergência na fonte (Gold): vida 75.54K na ficha e 77.14K na tabela.",
+        "Divergência na fonte (Rainbow): dano 151.07K na ficha e 154.27K na tabela.",
+        "Divergência na fonte (Rainbow): vida 302.14K na ficha e 308.54K na tabela.",
+        "Divergência na fonte (Secret): dano 604.29K na ficha e 617.09K na tabela.",
+        "Divergência na fonte (Secret): vida 1.21M na ficha e 1.23M na tabela."
+      ]
+    },
+    {
+      "id": "acc-1365",
+      "name": "Golden king",
+      "issues": [
+        "Divergência na fonte (Gold): raridade 6.000 na ficha e 10.000 na tabela.",
+        "Divergência na fonte (Rainbow): raridade 600.000 na ficha e 1.000.000 na tabela.",
+        "Divergência na fonte (Secret): raridade 60.000.000 na ficha e 100.000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3874",
+      "name": "Gravity Demon Triad",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 130,000,000,000,000 na ficha e 13,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4441",
+      "name": "Hero of Ten",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 20,000,000,000 na ficha e 2,000,000,000 na tabela.",
+        "Divergência na fonte (Gold): raridade 2,000,000,000,000 na ficha e 20,000,000,000,000 na tabela.",
+        "Divergência na fonte (Secret): raridade 2,000,000,000,000,000 na ficha e 20,000,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1766",
+      "name": "Ice Empress",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 10,000,000,000 na ficha e 10,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1779",
+      "name": "Ice Empress Shinigami",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 1,000,000,000,000 na ficha e 1,000,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3544",
+      "name": "Ice Queen",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 150,000,000,000,000 na ficha e 15,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4186",
+      "name": "Immortal Deity",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 20,00,000,000 na ficha e 20,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2361",
+      "name": "Kaiju Beast",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 2,250,000,000 na ficha e 225,000,000,000 na tabela.",
+        "Divergência na fonte (Gold): raridade 225,000,000,000 na ficha e 50,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4359",
+      "name": "King of the Tower",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 300,000,000,000,000 na ficha e 30,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4358",
+      "name": "Light Bearer",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 200,000,000,000,000 na ficha e 20,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4385",
+      "name": "Lighting Princess",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 280,000,000,000,000 na ficha e 28,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4395",
+      "name": "Lightning Princess",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 280,000,000,000,000 na ficha e 28,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3541",
+      "name": "Lone Sword",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 150,000,000,000,000 na ficha e 15,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1776",
+      "name": "Lunar Guardian",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 300,000,000,000 na ficha e 300,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2626",
+      "name": "Lunar Harbinger",
+      "issues": [
+        "Divergência na fonte (Gold): raridade 925,000,000,000 na ficha e 950,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2720",
+      "name": "Majin Researcher",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 120,000,000,000,000 na ficha e 100,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1781",
+      "name": "Masked Hollow",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 25,000,000,000,000 na ficha e 25,000,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1772",
+      "name": "Mist Hashira",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 50,000,000,000 na ficha e 50,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1484",
+      "name": "Mochi Emperor",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 5,00,000,000,000 na ficha e 5,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3307",
+      "name": "Monkey Deity",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 13,000,000,000 na ficha e 1,300,000,000 na tabela.",
+        "Divergência na fonte (Gold): raridade 1,300,000,000,000 na ficha e 13,000,000,000,000 na tabela.",
+        "Divergência na fonte (Secret): raridade 1,300,000,000,000,000 na ficha e 13,000,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2363",
+      "name": "Monster 10",
+      "issues": [
+        "Divergência na fonte (Basic): dano 6.7K na ficha e 7.1K na tabela.",
+        "Divergência na fonte (Basic): vida 13.4K na ficha e 14.2K na tabela.",
+        "Divergência na fonte (Gold): dano 26.8K na ficha e 28.41K na tabela.",
+        "Divergência na fonte (Gold): vida 53.6K na ficha e 56.82K na tabela.",
+        "Divergência na fonte (Rainbow): dano 107.2K na ficha e 113.63K na tabela.",
+        "Divergência na fonte (Rainbow): vida 214.4K na ficha e 227.26K na tabela.",
+        "Divergência na fonte (Secret): dano 428.8K na ficha e 454.53K na tabela.",
+        "Divergência na fonte (Secret): vida 857.6K na ficha e 909.06K na tabela."
+      ]
+    },
+    {
+      "id": "acc-2628",
+      "name": "Oni King",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 900,000,000,000,000 na ficha e 90,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2632",
+      "name": "Oni Tyrant",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 800,000,000,000,000 na ficha e 80,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4745",
+      "name": "Owl Ghoul Empress",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 30,00,000,000 na ficha e 30,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3380",
+      "name": "Pale Snake",
+      "issues": [
+        "Divergência na fonte (Gold): raridade 1,550,600,000,000 na ficha e 1,550,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2181",
+      "name": "Piercing Sword Saint",
+      "issues": [
+        "Divergência na fonte (Basic): dano 572 na ficha e 2.29K na tabela.",
+        "Divergência na fonte (Basic): vida 1.1K na ficha e 4.57K na tabela.",
+        "Divergência na fonte (Gold): dano 2.29K na ficha e 9.14K na tabela.",
+        "Divergência na fonte (Gold): vida 4.57K na ficha e 18.29K na tabela.",
+        "Divergência na fonte (Gold): raridade 50,000,000,000 na ficha e 50,000,000.000 na tabela.",
+        "Divergência na fonte (Rainbow): dano 9.15K na ficha e 36.61K na tabela.",
+        "Divergência na fonte (Rainbow): vida 18.29K na ficha e 73.15K na tabela."
+      ]
+    },
+    {
+      "id": "acc-4355",
+      "name": "Princess of Jahad",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 235,000,000,000,000 na ficha e 23,500,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1576",
+      "name": "Promised Child",
+      "issues": [
+        "Divergência na fonte (Gold): dano 434 na ficha e 436 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1767",
+      "name": "Red Pilot",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 12,500,000,000 na ficha e 12,500,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4386",
+      "name": "Red Tower",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 285,000,000,000,000 na ficha e 28,500,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3378",
+      "name": "Secondary Bomb",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 20,000,000,000 na ficha e 0 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4390",
+      "name": "Seventh Slayer",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 240,000,000,000,000 na ficha e 24,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1478",
+      "name": "Shadow Commander",
+      "issues": [
+        "Divergência na fonte (Gold): raridade 600,000,000,000 na ficha e 60,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1778",
+      "name": "Shadow Duelist",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 1,000,000,000,000 na ficha e 1,000,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1356",
+      "name": "Shield Hero",
+      "issues": [
+        "Divergência na fonte (Gold): dano 24.9K na ficha e 22.54K na tabela.",
+        "Divergência na fonte (Gold): vida 49.79K na ficha e 45.09K na tabela."
+      ]
+    },
+    {
+      "id": "acc-2888",
+      "name": "Slothful Sin",
+      "issues": [
+        "Divergência na fonte (Basic): dano 9.44K na ficha e 9.49K na tabela.",
+        "Divergência na fonte (Basic): vida 18.88K na ficha e 18.98K na tabela.",
+        "Divergência na fonte (Gold): dano 37.77K na ficha e 37.96K na tabela.",
+        "Divergência na fonte (Gold): vida 75.54K na ficha e 75.93K na tabela.",
+        "Divergência na fonte (Rainbow): dano 151.07K na ficha e 151.86K na tabela.",
+        "Divergência na fonte (Rainbow): vida 302.14K na ficha e 303.71K na tabela.",
+        "Divergência na fonte (Secret): dano 604.29K na ficha e 607.42K na tabela."
+      ]
+    },
+    {
+      "id": "acc-3780",
+      "name": "Slumbering Captain",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 175,000,000,000,000 na ficha e 17,500,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3872",
+      "name": "Sorcerer Killer",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 13,000,000,000 na ficha e 1,500,000,000 na tabela.",
+        "Divergência na fonte (Gold): raridade 1,300,000,000,000 na ficha e 15,000,000,000,000 na tabela.",
+        "Divergência na fonte (Rainbow): raridade 130,000,000,000,000 na ficha e 150,000,000,000,000 na tabela.",
+        "Divergência na fonte (Secret): raridade 1,300,000,000,000,000 na ficha e 15,000,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1770",
+      "name": "Sun Lion",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 25,000,000,000 na ficha e 25,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1519",
+      "name": "Sword Deity",
+      "issues": [
+        "Marcação de links inconsistente na fonte; conteúdo preservado para revisão."
+      ]
+    },
+    {
+      "id": "acc-1644",
+      "name": "Sword Saint",
+      "issues": [
+        "Divergência na fonte (Secret): raridade 500.000.000.000 na ficha e 50.000.000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4354",
+      "name": "Tenth Slayer",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 250,000,000,000,000 na ficha e 25,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1771",
+      "name": "Terrible Tornado",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 30,000,000,000 na ficha e 30,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2051",
+      "name": "The Almighty",
+      "issues": [
+        "Divergência na fonte (Gold): raridade 77.500,000,000 na ficha e 77,500,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2045",
+      "name": "The Balance",
+      "issues": [
+        "Divergência na fonte (Gold): dano 24.98K na ficha e 26.8K na tabela."
+      ]
+    },
+    {
+      "id": "acc-2046",
+      "name": "The Explode",
+      "issues": [
+        "Divergência na fonte (Rainbow): dano 79.66K na ficha e 79.66 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1773",
+      "name": "The Impure Ghost",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 100,000,000,000 na ficha e 100,000,000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1486",
+      "name": "Thunder Demon",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 6,000,000,000 na ficha e 60,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1626",
+      "name": "Titania",
+      "issues": [
+        "Divergência na fonte (Gold): raridade 20.00.000 na ficha e 20.000.000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-4353",
+      "name": "Turtle",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 210,000,000,000,000 na ficha e 21,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3539",
+      "name": "Twin Day Demon",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 150,000,000,000,000 na ficha e 15,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3537",
+      "name": "Twin Night Demon",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 150,000,000,000,000 na ficha e 15,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1458",
+      "name": "Undead Commander",
+      "issues": [
+        "Divergência na fonte (Basic): dano 4.82K na ficha e 4.28K na tabela.",
+        "Divergência na fonte (Basic): vida 9.64K na ficha e 8.55K na tabela.",
+        "Divergência na fonte (Gold): dano 19.29K na ficha e 17.1K na tabela.",
+        "Divergência na fonte (Gold): vida 38.58K na ficha e 34.2K na tabela.",
+        "Divergência na fonte (Rainbow): dano 77.16K na ficha e 68.4K na tabela.",
+        "Divergência na fonte (Rainbow): vida 154.32K na ficha e 136.8K na tabela.",
+        "Divergência na fonte (Secret): dano 308.64K na ficha e 273.6K na tabela.",
+        "Divergência na fonte (Secret): vida 617.28K na ficha e 547.2K na tabela."
+      ]
+    },
+    {
+      "id": "acc-2642",
+      "name": "Warlord of Kings",
+      "issues": [
+        "Divergência na fonte (Basic): dano 9.19K na ficha e 9.26K na tabela.",
+        "Divergência na fonte (Basic): vida 18.37K na ficha e 18.53K na tabela.",
+        "Divergência na fonte (Gold): dano 36.74K na ficha e 37.06K na tabela.",
+        "Divergência na fonte (Gold): vida 73.49K na ficha e 74.11K na tabela.",
+        "Divergência na fonte (Rainbow): dano 146.98K na ficha e 148.22K na tabela.",
+        "Divergência na fonte (Rainbow): vida 293.95K na ficha e 296.45K na tabela.",
+        "Divergência na fonte (Secret): dano 587.9K na ficha e 592.9K na tabela.",
+        "Divergência na fonte (Secret): vida 1.18M na ficha e 1.19M na tabela."
+      ]
+    },
+    {
+      "id": "acc-3252",
+      "name": "Warlord of Seas",
+      "issues": [
+        "Divergência na fonte (Basic): raridade 13,500,000,000 na ficha e 13,000,000,000 na tabela.",
+        "Divergência na fonte (Gold): raridade 1,350,000,000,000 na ficha e 1,300,000,000,000 na tabela.",
+        "Divergência na fonte (Rainbow): raridade 135,000,000,000,000 na ficha e 130,000,000,000,000 na tabela.",
+        "Divergência na fonte (Secret): raridade 13,500,000,000,000,000 na ficha e 13,000,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-2753",
+      "name": "Warrior of Fortitude",
+      "issues": [
+        "Efeito da habilidade não localizado na página."
+      ]
+    },
+    {
+      "id": "acc-1321",
+      "name": "Wild Hunter",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 30,000 na ficha e 20,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-3583",
+      "name": "Witch of Water",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 160,000,000,000,000 na ficha e 16,000,000,000,000 na tabela."
+      ]
+    },
+    {
+      "id": "acc-1768",
+      "name": "Wizard King",
+      "issues": [
+        "Divergência na fonte (Rainbow): raridade 15,000,000,000 na ficha e 15,000,000.000 na tabela."
+      ]
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-02T20:33:49.258Z",
+      "added": 628,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Importação da Wiki oficial"
+    },
+    {
+      "at": "2026-12-02T20:42:50.772Z",
+      "added": 0,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Importação da Wiki oficial"
+    },
+    {
+      "at": "2026-12-02T20:51:33.900Z",
+      "added": 0,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Importação da Wiki oficial"
+    },
+    {
+      "at": "2026-12-02T20:56:30.419Z",
+      "added": 1,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Importação da Wiki oficial"
+    },
+    {
+      "at": "2026-12-02T21:04:40.137Z",
+      "added": 0,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Atualização da Wiki e da memória de traduções"
+    },
+    {
+      "at": "2026-12-02T21:15:53.245Z",
+      "added": 0,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Atualização da Wiki e da memória de traduções"
+    },
+    {
+      "at": "2026-12-02T21:28:47.916Z",
+      "added": 0,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Atualização da Wiki e da memória de traduções"
+    },
+    {
+      "at": "2026-12-02T21:32:57.868Z",
+      "added": 0,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Importação da Wiki oficial"
+    },
+    {
+      "at": "2026-12-02T21:34:00.991Z",
+      "added": 0,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Atualização da Wiki e da memória de traduções"
+    },
+    {
+      "at": "2026-12-02T21:35:34.595Z",
+      "added": 0,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Importação da Wiki oficial"
+    },
+    {
+      "at": "2026-12-03T04:12:02.285Z",
+      "added": 0,
+      "changed": 20,
+      "retained": 627,
+      "summary": "War of the Seas: 19 artes locais, habilidades revisadas por capturas do jogo 11.0.3 e confirmação da invocação de Cerberus. Sem reimportação."
+    },
+    {
+      "at": "2026-12-03T16:58:26.930Z",
+      "added": 0,
+      "changed": 456,
+      "retained": 627,
+      "summary": "Revisão de inglês para PT-BR: termos de combate, números e descrições de habilidades."
+    },
+    {
+      "at": "2026-12-03T16:59:11.403Z",
+      "added": 0,
+      "changed": 1,
+      "retained": 627,
+      "summary": "Revisão de inglês para PT-BR: termos de combate, números e descrições de habilidades."
+    },
+    {
+      "at": "2026-12-03T17:36:21.476Z",
+      "added": 0,
+      "changed": 0,
+      "retained": 0,
+      "summary": "Atualização da Wiki e da memória de traduções"
+    }
+  ]
+}
